@@ -1,5 +1,5 @@
 name = "paleyCliqueOrbits"
-defaultTargets = ["Conjectures", "Branch", "ThirdPeak", "ConsecutiveIntegralSizes"]
+defaultTargets = ["Conjectures", "Branch", "ThirdPeak", "ConsecutiveIntegralSizes", "Taylor", "Orders", "Arithmetic", "Incidence"]
 
 [[require]]
 name = "mathlib"
@@ -18,3 +18,15 @@ name = "ThirdPeak"
 
 [[lean_lib]]
 name = "ConsecutiveIntegralSizes"
+
+[[lean_lib]]
+name = "Taylor"
+
+[[lean_lib]]
+name = "Orders"
+
+[[lean_lib]]
+name = "Arithmetic"
+
+[[lean_lib]]
+name = "Incidence"

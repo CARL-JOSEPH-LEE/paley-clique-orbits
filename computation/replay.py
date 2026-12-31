@@ -36,7 +36,7 @@ def build(name,folder):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("part",choices=["small","systems","cpu","index","gram"])
+    parser.add_argument("part",choices=["small","systems","cpu","index","gram","wide"])
     parser.add_argument("--from-prime",type=int,default=251)
     parser.add_argument("--through",type=int,default=863)
     args=parser.parse_args()
@@ -44,6 +44,7 @@ def main():
         data=source("SmallOrbits.py")
         if data!=(HERE/"SmallOrbits.txt").read_bytes(): raise SystemExit("orbit table mismatch")
         print("All 30 representatives match.")
+        print(source("SmallChecks.py").decode("ascii").strip())
     elif args.part=="systems":
         for file in ("Systems.py","CrossArithmetic.py"):
             print(source(file).decode("ascii").strip())
@@ -61,6 +62,13 @@ def main():
                 print(data.decode("ascii").strip(),flush=True)
                 if digest(data.replace(b"\n",b"\r\n"))!=expected:raise SystemExit("Mismatch for "+cmd)
                 print("Verified",cmd,flush=True)
+    elif args.part=="wide":
+        with tempfile.TemporaryDirectory() as d:
+            gram=build("Gram",Path(d))
+            row=run(gram,863,0,1,0).decode("ascii").strip()
+            if row.split()!="863 866 58 15552 0 1 1 0 4 10545243305965255376".split():
+                raise SystemExit("Mismatch at rank zero of 863")
+            print("Verified",row)
     elif args.part=="gram":
         print(source("CheckGramRuns.py","--through",863).decode("ascii").strip())
         rows=[s.split() for s in (HERE/"GramRuns.txt").read_text("ascii").splitlines()[1:]]
