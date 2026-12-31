@@ -1,0 +1,77 @@
+Two Orbits at the Clique Gap in Paley Graphs of Square Order
+Copyright 2026–2027 Zhongshu Li
+Licensed under the Apache License, Version 2.0.
+
+The 65 Lean files in Conjectures/ArxivProblems and ConsecutiveIntegralSizes.lean
+are unmodified contributions by Zhongshu Li (@carl-joseph-lee) to Goldbach
+Proofs under Apache-2.0. The last file sits at the root here. The links below
+identify the source revisions, with one entry per file. Branch.lean and
+ThirdPeak.lean reuse and extend the corresponding proofs under that license.
+The external tools, Lean, Mathlib and their dependencies retain their licenses.
+
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/8c6d459d4bc3f9e8b1fbd4817955ee17f8c0f943/lean/Conjectures/ArxivProblems/ConsecutiveIntegralSizes.lean#L1-L103
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/15bcc5ed104d4e2b87aa1066815a7aea3f801b28/lean/Conjectures/ArxivProblems/CyclotomicCliqueCompletion.lean#L1-L880
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/80052c0a4038500b0136f37ac04a6091349441b3/lean/Conjectures/ArxivProblems/GeneralizedPaleyStability.lean#L1-L1279
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/a8ef01f670590342ce6d22311dc981e18fe7e62d/lean/Conjectures/ArxivProblems/HyperellipticHeight.lean#L1-L429
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/a8ef01f670590342ce6d22311dc981e18fe7e62d/lean/Conjectures/ArxivProblems/HyperellipticHeight/Branches.lean#L1-L312
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/a8ef01f670590342ce6d22311dc981e18fe7e62d/lean/Conjectures/ArxivProblems/HyperellipticHeight/Coordinates.lean#L1-L512
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/a8ef01f670590342ce6d22311dc981e18fe7e62d/lean/Conjectures/ArxivProblems/HyperellipticHeight/Descent.lean#L1-L401
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/a8ef01f670590342ce6d22311dc981e18fe7e62d/lean/Conjectures/ArxivProblems/HyperellipticHeight/Dimensions.lean#L1-L348
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/a8ef01f670590342ce6d22311dc981e18fe7e62d/lean/Conjectures/ArxivProblems/HyperellipticHeight/Directions.lean#L1-L307
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/a8ef01f670590342ce6d22311dc981e18fe7e62d/lean/Conjectures/ArxivProblems/HyperellipticHeight/Evaluation.lean#L1-L584
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/a8ef01f670590342ce6d22311dc981e18fe7e62d/lean/Conjectures/ArxivProblems/HyperellipticHeight/Examples.lean#L1-L350
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/a8ef01f670590342ce6d22311dc981e18fe7e62d/lean/Conjectures/ArxivProblems/HyperellipticHeight/Graphs.lean#L1-L454
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/a8ef01f670590342ce6d22311dc981e18fe7e62d/lean/Conjectures/ArxivProblems/HyperellipticHeight/Orders.lean#L1-L538
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/a8ef01f670590342ce6d22311dc981e18fe7e62d/lean/Conjectures/ArxivProblems/HyperellipticHeight/PointEstimate.lean#L1-L272
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/a8ef01f670590342ce6d22311dc981e18fe7e62d/lean/Conjectures/ArxivProblems/HyperellipticHeight/Tests.lean#L1-L502
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap.lean#L1-L31
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/Caps.lean#L1-L183
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/Charts.lean#L1-L269
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/ComponentRates.lean#L1-L322
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/CompositePower.lean#L1-L245
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/Correspondence.lean#L1-L524
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/Cube125.lean#L1-L433
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/CubicCosts.lean#L1-L898
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/CubicGraphs.lean#L1-L1702
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/CubicInputs.lean#L1-L75
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/Cyclic.lean#L1-L1134
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/Density.lean#L1-L248
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/DigitPairs.lean#L1-L787
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/DigitShifts.lean#L1-L1344
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/EarlyRanks.lean#L1-L813
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/EndCube.lean#L1-L21
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/EndSquare.lean#L1-L24
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/Equality.lean#L1-L384
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/Intersections.lean#L1-L293
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/Kernels.lean#L1-L814
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/Marked.lean#L1-L545
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/Norm.lean#L1-L1276
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/Pencil.lean#L1-L914
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/Prime.lean#L1-L66
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/Quartic.lean#L1-L701
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/Reduction.lean#L1-L94
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/RowSpaces.lean#L1-L1056
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/Rows.lean#L1-L955
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/SignedCurve.lean#L1-L1477
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/Small.lean#L1-L392
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/Specialization.lean#L1-L593
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/SquareGraphs.lean#L1-L1192
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/SquarePower.lean#L1-L99
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/SquareRank.lean#L1-L901
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/4f1c25f617096d6531fac60acbbfe4bd595a7665/lean/Conjectures/ArxivProblems/PaleyCliqueGap/Window.lean#L1-L338
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/c0d46062f2648763b1c7cfdf37b22ee80733e2b4/lean/Conjectures/ArxivProblems/PaleyCliqueOrbits.lean#L1-L238
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/c0d46062f2648763b1c7cfdf37b22ee80733e2b4/lean/Conjectures/ArxivProblems/PaleyCliqueOrbits/Cubic.lean#L1-L2348
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/c0d46062f2648763b1c7cfdf37b22ee80733e2b4/lean/Conjectures/ArxivProblems/PaleyCliqueOrbits/Finite.lean#L1-L795
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/c0d46062f2648763b1c7cfdf37b22ee80733e2b4/lean/Conjectures/ArxivProblems/PaleyCliqueOrbits/Higher.lean#L1-L1095
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/c0d46062f2648763b1c7cfdf37b22ee80733e2b4/lean/Conjectures/ArxivProblems/PaleyCliqueOrbits/Lift.lean#L1-L367
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/c0d46062f2648763b1c7cfdf37b22ee80733e2b4/lean/Conjectures/ArxivProblems/PaleyCliqueOrbits/Orbit.lean#L1-L649
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/c0d46062f2648763b1c7cfdf37b22ee80733e2b4/lean/Conjectures/ArxivProblems/PaleyCliqueOrbits/Square.lean#L1-L1154
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/f9c28ccd980e948512fae368988c79c3be4245ca/lean/Conjectures/ArxivProblems/PaleyDensitySpectrum.lean#L1-L3005
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/217e56672abbd2b6eebba5bf2630caaf9e0e84f1/lean/Conjectures/ArxivProblems/PaleyPrimeOrbits.lean#L1-L1613
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/632867135e52355eb22ad8ad1dbfad1d00308190/lean/Conjectures/ArxivProblems/PaleyThirdSpectrum.lean#L1-L138
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/632867135e52355eb22ad8ad1dbfad1d00308190/lean/Conjectures/ArxivProblems/PaleyThirdSpectrum/Agreement.lean#L1-L289
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/632867135e52355eb22ad8ad1dbfad1d00308190/lean/Conjectures/ArxivProblems/PaleyThirdSpectrum/Completions.lean#L1-L152
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/632867135e52355eb22ad8ad1dbfad1d00308190/lean/Conjectures/ArxivProblems/PaleyThirdSpectrum/Coordinates.lean#L1-L282
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/632867135e52355eb22ad8ad1dbfad1d00308190/lean/Conjectures/ArxivProblems/PaleyThirdSpectrum/Reduction.lean#L1-L111
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/632867135e52355eb22ad8ad1dbfad1d00308190/lean/Conjectures/ArxivProblems/PaleyThirdSpectrum/Transfer.lean#L1-L322
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/05ee2af3cb8b74c370f586baff529b19959af6de/lean/Conjectures/ArxivProblems/PowerDifferenceRigidity.lean#L1-L305

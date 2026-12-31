@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "引用本项成果时请注明论文题目、作者及所用版本的提交哈希。原始证明的首发位置详见 NOTICE。"
+type: software
+title: "Two Orbits at the Clique Gap in Paley Graphs of Square Order"
+authors:
+  - family-names: Li
+    given-names: Zhongshu
+    orcid: "https://orcid.org/0009-0000-8241-0182"
+repository-code: "https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits"
+license: Apache-2.0
+keywords:
+  - Paley graphs
+  - maximal cliques
+  - finite geometry
+  - hyperelliptic curves
+  - Lean
