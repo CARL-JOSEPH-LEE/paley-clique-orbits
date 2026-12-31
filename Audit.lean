@@ -1,3 +1,4 @@
+import Effective
 import FiniteParity
 import Taylor
 import Arithmetic
@@ -22,7 +23,7 @@ run_cmd do
     let some i := env.getModuleIdxFor? n | continue
     let m := env.header.moduleNames[i.toNat]!
     unless (`Conjectures.ArxivProblems).isPrefixOf m ||
-        [`Branch, `ThirdPeak, `ConsecutiveIntegralSizes, `Taylor, `Orders, `Arithmetic, `Incidence, `FiniteParity].contains m do continue
+        [`Branch, `ThirdPeak, `ConsecutiveIntegralSizes, `Taylor, `Orders, `Arithmetic, `Incidence, `FiniteParity, `Effective].contains m do continue
     mods := mods.insert m
     decls := decls.push n
   let allowed := [`propext, `Classical.choice, `Quot.sound]
@@ -31,7 +32,7 @@ run_cmd do
     for ax in ← collectAxioms n do
       unless allowed.contains ax do throwError "Unexpected axiom {ax} in {n}"
       found := found.insert ax
-  unless mods.toList.length == 73 do throwError "Unexpected module count: {mods.toList}"
+  unless mods.toList.length == 74 do throwError "Unexpected module count: {mods.toList}"
   logInfo m!"Checked {decls.size} theorems in {mods.toList.length} modules. Axioms: {found.toList}"
 
 #print axioms Conjectures.ArxivProblems.PaleyCliqueOrbits
@@ -53,3 +54,6 @@ run_cmd do
 #print axioms PaleySizes.Parity.interpolation
 #print axioms PaleySizes.Parity.no_successor
 #print axioms PaleySizes.Parity.third
+#print axioms EffectiveSizes.adjacent
+#print axioms EffectiveSizes.lift_iff
+#print axioms EffectiveSizes.point_sets

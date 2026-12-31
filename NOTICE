@@ -7,8 +7,8 @@ are unmodified contributions by Zhongshu Li (@carl-joseph-lee) to Goldbach
 Proofs under Apache-2.0. The last file sits at the root here. The links below
 identify the source revisions, with one entry per file. Branch.lean and
 ThirdPeak.lean reuse and extend the corresponding proofs under that license.
-Taylor.lean, Orders.lean, Arithmetic.lean, Incidence.lean and FiniteParity.lean
-were written for this paper. FiniteParity.lean adapts the chart reduction
+Taylor.lean, Orders.lean, Arithmetic.lean, Incidence.lean, FiniteParity.lean and
+Effective.lean were written for this paper. The last two adapt the chart
 and completion arguments from PaleyThirdSpectrum below. These modules
 are distributed under Apache-2.0.
 The external tools, Lean, Mathlib and their dependencies retain their licenses.
