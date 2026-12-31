@@ -1,6 +1,8 @@
 # Paley 图中的第二大极大团，为什么过了 23 就只剩两种？
 
-**Hexagon 英文预印本**　[Two Orbits at the Clique Gap in Paley Graphs of Square Order](https://hexagonmath.org/2612.13525v1) · [阅读 PDF](https://hexagonmath.org/pdf/2612.13525v1)
+**Hexagon 英文预印本**　[Two Orbits at the Clique Gap in Paley Graphs of Square Order](https://hexagonmath.org/2612.13525v1)
+
+[Zhongshu Li](https://hexagonmath.org/users/user_abbd0e08-0f77-45cf-b74a-f015d55821b1) · 2612.13525v1 · [阅读 PDF（47 页）](https://hexagonmath.org/pdf/2612.13525v1) · [下载 LaTeX 源码](https://hexagonmath.org/src/2612.13525v1) · [BibTeX](https://hexagonmath.org/api/bibtex/2612.13525v1) · [引用信息](CITATION.cff)
 
 [仓库版 PDF](manuscript/main.pdf) · [LaTeX 源码](manuscript/main.tex) · [原问题第 4 问](https://arxiv.org/pdf/2102.03822v3#page=3) · [早期证明与版本记录](NOTICE)
 
@@ -78,6 +80,13 @@ $$
 [猜想 2](https://arxiv.org/pdf/0804.1285v2#page=8) 还预测，除两个指定小参数外，出现偶数大小就必能再多一个点。取 $q=3^{151}$，第三大尺寸为 $(q+1)/4+\lfloor\sqrt q/2\rfloor+1$，是偶数，加一后的尺寸不存在。第 6 节逐项核对了这个具体域的估计，因而不必猜测它是否已跨过某个渐近门槛。
 
 ## 和前三篇的关系
+
+| 篇次 | 研究问题 | 预印本 | 证明与复现 |
+| --- | --- | --- | --- |
+| 第一篇 | 超过临界大小的团为何能唯一补全为最大团？ | [间隙与唯一补全](https://hexagonmath.org/2612.12340v1) | [GitHub](https://github.com/CARL-JOSEPH-LEE/paley-clique-gap) |
+| 第二篇 | 极大团与最大团的大小之比为何不能趋近三分之一？ | [极大团的密度极限](https://hexagonmath.org/2612.12551v1) | [GitHub](https://github.com/CARL-JOSEPH-LEE/paley-density-spectrum) |
+| 第三篇 | 把平方换成更高次幂后，哪些比例可以出现？线性无关的特征函数的支撑并集最小有多大？ | [广义密度谱与联合支撑](https://hexagonmath.org/2612.12694v1) | [GitHub](https://github.com/CARL-JOSEPH-LEE/paley-cliques-and-supports) |
+| **第四篇（本文）** | 为什么 $q\ge 25$ 时第二档恰有两个轨道？第三档有多大？ | [临界团分类与第三档大小](https://hexagonmath.org/2612.13525v1) | 本仓库 |
 
 [第一篇](https://hexagonmath.org/2612.12340v1) 确定第二档的大小。[第二篇](https://hexagonmath.org/2612.12551v1) 给出正密度结构，足以解释充分大参数的行为。[第三篇](https://hexagonmath.org/2612.12694v1) 把密度研究拓展到更一般的幂剩余图，并研究特征函数支撑。本篇处理临界值的全部轨道，给出从哪个参数开始不再有例外的精确答案。
 
@@ -202,6 +211,6 @@ python -B replay.py gram
 
 ## 引用、署名与许可
 
-论文于 2026 年 12 月 31 日（UTC）在 Hexagon 公开。引用论文时请注明预印本编号 [2612.13525v1](https://hexagonmath.org/2612.13525v1)，可直接下载 [BibTeX 引文](https://hexagonmath.org/api/bibtex/2612.13525v1)。引用 Lean 证明或计算程序时，请同时注明所用的提交哈希。
+论文于 2026 年 12 月 31 日（UTC）在 Hexagon 公开。引用论文时请注明预印本编号 [2612.13525v1](https://hexagonmath.org/2612.13525v1)。引用 Lean 证明或计算程序时，请同时注明所用的提交哈希。
 
 作者为 Zhongshu Li。研究、形式化、计算、写作和审阅主要使用了人工智能工具。感谢 Our Goldbach Community、Lean 和 Mathlib 社区。Hexagon 预印本采用 [CC BY 4.0 许可](https://creativecommons.org/licenses/by/4.0/)，仓库代码采用 [Apache 2.0 许可](LICENSE)。引用信息见 [CITATION.cff](CITATION.cff)。
