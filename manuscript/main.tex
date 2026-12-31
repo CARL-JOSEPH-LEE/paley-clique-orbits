@@ -40,7 +40,7 @@
 \end{center}
 \vspace{3pt}
 \begin{abstract}
-At \(q=23\) and \(q=25\) the second largest maximal cliques in the Paley graph of order \(q^2\) have the same size, thirteen. At \(23\) they form four orbits. At \(25\) there are two, and this pattern persists. We solve Problem~4 of Goryainov, Masley and Shalaginov by classifying the maximal cliques of size \((q+(q\bmod 4))/2\) for every odd prime power \(q\). The proof is computer-assisted. After adjoining infinity, the two families for \(q\ge25\) have a common description on a projective subline. Its position relative to infinity distinguishes them. We use this description to classify the second highest genus of extremal hyperelliptic double covers over \(\F_{q^2}\). Allowing two exterior conjugate pairs gives a formula for the third largest maximal clique size for all sufficiently large \(q\). We also give a counterexample over \(\F_{67}\) to a conjecture of Kiermaier and Kurz on consecutive sizes.
+For both \(q=23\) and \(q=25\) the second largest maximal cliques of the Paley graph of order \(q^2\) have thirteen vertices. They form four orbits at \(23\) but only two at \(25\), and the latter pattern persists. We solve Problem~4 of Goryainov, Masley and Shalaginov by classifying the maximal cliques of size \((q+(q\bmod 4))/2\) for every odd prime power \(q\). The proof is computer-assisted. For \(q\ge25\) one projective configuration gives both orbits, distinguished by the position of infinity. Moving infinity merges them in the Taylor extension and gives one extremal hyperelliptic curve per sign at the second highest genus \(\lfloor(q+1)/4\rfloor\). Allowing one more exterior conjugate pair brings Legendre elliptic curves into the problem. Their orders give an integer formula for the third largest size for all sufficiently large \(q\), and counterexamples to two conjectures of Kiermaier and Kurz on maximal integral point sets.
 \end{abstract}
 
 \section{The endpoint of the gap}\label{intro}
@@ -51,24 +51,23 @@ Normalize a line of square direction to \(L\). How much of it can one keep on ad
  d=(q+1)/2,\qquad \epsilon=\mathbf1_{q\equiv3\bmod4},
  \qquad m=d+\epsilon .
 \]
-The construction of Baker, Ebert, Hemmeter and Woldar\first{2} thus gives a maximal clique of size \(m\). A second construction uses half of a norm circle.\first{3} Goryainov, Masley and Shalaginov\first{4} found a fractional linear correspondence between the constructions. Their Problem~3 asks about the interval between \(m\) and \(q\), and their \href{https://arxiv.org/pdf/2102.03822v3\#page=3}{Problem~4} asks for \emph{all} maximal cliques at \(m\). For \(q>3\) the earlier gap theorem (Theorem~1.1 of the first paper in this series)\first{5} excludes larger proper sizes. Thus an \(m\)-clique is maximal exactly when it is noncollinear.
+The construction of Baker, Ebert, Hemmeter and Woldar\first{2} thus gives a maximal clique of size \(m\). A second construction uses half of a norm circle.\first{3} Goryainov, Masley and Shalaginov\first{4} found a fractional linear correspondence between the constructions. Their Problem~3 asks about the interval between \(m\) and \(q\), and their \href{https://arxiv.org/pdf/2102.03822v3\#page=3}{Problem~4} asks for \emph{all} maximal cliques at \(m\). For \(q>3\) the earlier gap theorem (Theorem~1.1 of the first paper in this series)\first{5} excludes larger proper sizes. In this range an \(m\)-clique is maximal exactly when it is noncollinear.
 
 \begin{theorem}[Endpoint classification]\label{main}
-For every odd prime power \(q\ge25\), the maximal \(m\)-cliques in \(P(q^2)\) form precisely two orbits. Each consists of all translates and nonzero square multiples of one of the sets \(D_\alpha,A_\alpha\) of Section~\ref{models}. The greatest intersection with a \(q\)-clique is \(d-1\) for the first family and at most \(2+\epsilon\) for the second.
+For every odd prime power \(q\ge25\), the maximal \(m\)-cliques in \(P(q^2)\) form precisely two orbits. Each consists of all translates and nonzero square multiples of one of the sets \(D_\alpha,A_\alpha\) of Section~\ref{models}. The greatest intersection with a \(q\)-clique is \(d-1\) for the first family and \(2+\epsilon\) for the second.
 
-For smaller \(q\) the orbit counts under the full automorphism group are
+For smaller \(q\) the full orbit counts are as follows (representatives in Appendix~\ref{small}).
 \[
 \begin{array}{c|rrrrrrrrr}
  q&3&5&7&9&11&13&17&19&23\\ \hline
  \text{orbits}&1&1&1&3&3&4&9&4&4 .
 \end{array}
 \]
-Representatives are specified in Appendix~\ref{small}.
 \end{theorem}
 
-\Hd{Scope and earlier work.} The two-orbit prediction is explicit in Goryainov's Conjecture~2.\first{6} Chen, Goryainov and Hu\first{7} analyze the exceptional small orders. The abstract of Hu and Chen\first{8} states the two-orbit pattern and describes a study of six small orders. Our comparison here is limited to that abstract. Brouwer, Goryainov, Shalaginov and Yip\first{9} discuss checks through \(109\). In the language of integral point sets the question for \(q\equiv3\bmod4\) goes back at least to Kiermaier and Kurz.\first{10}
+\Hd{Scope and earlier work.} The two-orbit prediction is recorded in Brouwer's September 2022 note\first{6} and in Goryainov's Conjecture~2.\first{7} Chen, Goryainov and Hu\first{8} analyze the exceptional small orders. The abstract of Hu and Chen\first{9} states the two-orbit pattern and describes a study of six small orders. Our comparison here is limited to that abstract. Brouwer, Goryainov, Shalaginov and Yip\first{10} report checks through \(109\) and retain the general prediction as a conjecture in Section~1.6. In the language of integral point sets the question for \(q\equiv3\bmod4\) goes back at least to Kiermaier and Kurz.\first{11}
 
-The gap theorem settles the size question. The dyadic limit theorem\first{11} and its extension to higher index\first{12} describe large cliques at a fixed positive density. In particular, the concentration argument there already forces one exterior conjugate pair at the second size for sufficiently large \(q\). The difficulty here is to reach \emph{every} parameter down to the last exception. We give a single incidence condition with explicit proofs in complementary ranges. We then use the location of infinity in two ways. Forgetting which point was infinity merges the two orbits in a problem about branch divisors. Keeping the marked chart but allowing a second exterior pair brings a quadratic character sum of a cubic polynomial into the size problem.
+The gap theorem settles the size question. The dyadic limit theorem\first{12} and its extension to higher index\first{13} describe large cliques at a fixed positive density. In particular, the concentration argument there already forces all exterior points to come from one conjugate pair at the second size for sufficiently large \(q\). The difficulty here is to reach \emph{every} parameter down to the last exception. We give a single incidence condition with explicit proofs in complementary ranges. We then use the location of infinity in two ways. Forgetting which point was infinity merges the two orbits in a problem about branch divisors. Keeping the marked chart but allowing a second exterior pair brings a quadratic character sum of a cubic polynomial into the size problem. Section~\ref{integral} applies the resulting size formula to two questions about integral point sets. The key distinction is between gaps near half the field size, which come from geometry, and gaps near a quarter, which can depend on a single missing elliptic trace.
 
 \section{A line with one or two exterior points}\label{models}
 Let \(\chi\) be the quadratic character of \(E\). Choose \(\alpha\ne0\) with \(\bar\alpha=-\alpha\), so \(\Delta=\alpha^2\) is a nonsquare in \(L\). Put \(Q=\ker N_{E/L}\) and \(Q_0=\{w^2:w\in Q\}=\{w:w^d=1\}\). For \(u\notin L\) define
@@ -77,22 +76,18 @@ Let \(\chi\) be the quadratic character of \(E\). Choose \(\alpha\ne0\) with \(\
  D_u=B_u\cup\{u\}\cup\{\bar u:\epsilon=1\},\qquad
  A_\alpha=\alpha Q_0\cup\{0:\epsilon=1\}.
 \]
-Then \(D_\alpha\) is the set of Goryainov et al., \href{https://arxiv.org/pdf/2102.03822v3\#page=6}{Construction 1, p. 6}. The quadratic lines through \(\alpha\) meet \(L\) precisely at the points of \(B_\alpha\). The set \(A_\alpha\) is \href{https://arxiv.org/pdf/2102.03822v3\#page=8}{Construction 4, p. 8}. Its other choice \(Q_1=\omega Q_0\), for a generator \(\omega\) of \(Q\), gives the same orbit since \(Q=(E^\times)^{q-1}\) consists of squares.
+Then \(D_\alpha\) is the set of Goryainov et al., \href{https://arxiv.org/pdf/2102.03822v3\#page=6}{Construction 1, p. 6}. The quadratic lines through \(\alpha\) meet \(L\) precisely at the points of \(B_\alpha\). The set \(A_\alpha\) is \href{https://arxiv.org/pdf/2102.03822v3\#page=8}{Construction 4, p. 8}. For \(q\equiv3\bmod4\) see also the earlier integral circle construction of Kiermaier and Kurz, Theorem~9.\refn{11} The alternative choice \(Q_1=\omega Q_0\), for a generator \(\omega\) of \(Q\), gives the same orbit since \(Q=(E^\times)^{q-1}\) consists of squares.
 
 A subline is a projective image of \(\widehat L=L\cup\{\infty\}\) in \(\mathbf P^1(E)\). Sublines through infinity are affine \(L\)-lines with infinity adjoined, since one can first move the preimage of infinity to infinity over \(L\). Write \(R(S)\) for the largest number of marks of \(S\cup\{\infty\}\) on a subline.
 
-\begin{prop}[Incidence criterion]\label{criterion} For \(q\ge9\), the maximal \(m\)-cliques \(S\) with \(R(S)\ge d\) are exactly
+\begin{prop}[Incidence criterion]\label{criterion} For \(q\ge9\), the noncollinear \(m\)-cliques \(S\) with \(R(S)\ge d\) are exactly
 \[
                  b+aD_\alpha,\qquad b+aA_\alpha
        \qquad (b\in E,\ a\in(E^\times)^2).
 \]
 These families are two distinct full automorphism orbits. In each case \(R(S)=d\) and the subline attaining it is unique. It contains infinity precisely in the first family.
 \end{prop}
-\begin{proof}
-
-\emph{The exterior companion.}\quad
-
-For \(q\ge5\), use the coordinate
+\begin{proof} \emph{The exterior companion.} For \(q\ge5\), use the coordinate
 \[
  \rho_u(z)=\frac{z-\bar u}{z-u}=1+\frac{u-\bar u}{z-u}.
 \]
@@ -102,7 +97,7 @@ If \(v\notin L\) is adjacent to every member of \(B_u\), then \(B_v=B_u\) by car
 \[
              \big((X-a)(X-\bar a)\big)^{(q-1)/2}.
 \]
-Its value at \(t\in L\) is \(\chi(t-a)\). The two polynomials agree at \(q\) points and have degree \(q-1\), so their roots agree. Thus \(v=u\) or \(v=\bar u\). Both give the same neighborhood. Finally \(\chi(u-\bar u)=(-1)^d\), which is \(1\) precisely when \(\epsilon=1\). Since \(L^\times\) consists of squares in \(E\), the seed \(B_u\cup\{u\}\) has the unique maximal completion \(D_u\). For uniqueness in the broader setting of Desarguesian nets see \href{https://arxiv.org/pdf/2503.09914\#page=5}{Brouwer et al., Theorem~2.1}.\refn{9}
+Its value at \(t\in L\) is \(\chi(t-a)\). The two polynomials agree at \(q\) points and have degree \(q-1\), so their roots agree. Thus \(v=u\) or \(v=\bar u\). Both give the same neighborhood. Finally \(\chi(u-\bar u)=(-1)^d\), which is \(1\) precisely when \(\epsilon=1\). Since \(L^\times\) consists of squares in \(E\), the seed \(B_u\cup\{u\}\) has the unique maximal completion \(D_u\). For uniqueness in the broader setting of Desarguesian nets see \href{https://arxiv.org/pdf/2503.09914\#page=5}{Brouwer et al., Theorem~2.1}.\refn{10}
 
 \par\medskip\noindent\textbf{Which mark was infinity?}\quad
 
@@ -112,7 +107,7 @@ For a finite mark \(a\), the projectivity \(I_a(z)=1/(z-a)\) exchanges the roles
 \]
 Differences from zero are reciprocals of squares. The inverse \(w\mapsto a+1/w\) gives the converse, also for any one-point extension. Thus maximality survives this change of chart.
 
-Choose three marks on a subline realizing \(R(S)\ge d\). Send them to \(\infty,0,1\) by a marked inversion if necessary and an affine map with square multiplier. If the subline contains the old infinity, take that mark first. The subline becomes \(\widehat L\), since the projective linear groups over \(E\) and \(L\) are both sharply triply transitive on their respective projective lines. In particular a triple determines a unique subline. There must be an exterior mark, as \(m<q\) and the finite clique is maximal. Take \(u\) to be the image of the old infinity if it is exterior, and any exterior mark otherwise. There are at least \(d-1\) finite base marks, so they exhaust \(B_u\). Hence the normalized finite set is \(D_u\).
+Choose three marks on a subline realizing \(R(S)\ge d\). Send them to \(\infty,0,1\) by a marked inversion if necessary and an affine map with square multiplier. If the subline contains the old infinity, take that mark first. The subline becomes \(\widehat L\), since the projective linear groups over \(E\) and \(L\) are both sharply triply transitive on their respective projective lines. In particular a triple determines a unique subline. There must be an exterior mark, for otherwise all original marks would lie on a subline through the original infinity, making \(S\) collinear. Take \(u\) to be the image of the old infinity if it is exterior, and any exterior mark otherwise. There are at least \(d-1\) finite base marks, so they exhaust \(B_u\). Every further exterior mark must be \(\bar u\) by the companion argument, and counting to \(m\) forces just the set \(D_u\).
 
 If the old infinity stayed fixed, the normalization was affine. Otherwise compose with \(I_u\) to restore infinity. The resulting finite set is
 \[
@@ -132,9 +127,8 @@ The two displayed sublines are \(\widehat L\) and the norm circle \(\alpha Q\), 
 \[
         z\longmapsto b+az^{p^j},\qquad a\in(E^\times)^2,\quad b\in E,\quad 0\le j<2h .
 \]
-They preserve sublines and fix infinity. Frobenius sends \(\alpha\) to an \(L^\times\)-multiple of itself and preserves \(Q_0\), so each family is one full orbit. The position of infinity separates them. Equivalently the line model has \(d-1\) collinear vertices, while a line meets the norm circle in at most two points by its quadratic equation, giving at most \(2+\epsilon\) in the second model.
+They preserve sublines and fix infinity. Frobenius sends \(\alpha\) to an \(L^\times\)-multiple of itself and preserves \(Q_0\), so each family is one full orbit. The position of infinity separates them. Equivalently the line model has \(d-1\) collinear vertices, while a line meets the norm circle in at most two points by its quadratic equation, giving at most \(2+\epsilon\) in the second model. This last bound is attained. For \(\epsilon=0\) take the line through any two vertices. For \(\epsilon=1\) the points \(-\alpha,0,\alpha\) lie on a line since \(d\) is even. Both models are noncollinear, and both were shown to be maximal.
 \end{proof}
-
 
 \section{Where the classification is proved}\label{ranges}
 \begin{lemma}[Concentration]\label{conc}
@@ -159,18 +153,34 @@ Prime \(p\ge1301\) & Three interpolation rectangles & \ref{primes}.1--\ref{prime
 \(251\le p\le863\) & An integer Gram inequality & \ref{gpu}\\
 \bottomrule
 \end{tabular}\end{center}
-In the first two ranges the signed equation supplies low-degree relations. A fractional linear component is the only way enough marks can survive. For prime parameters the binomial support has no missing digits, so instead we interpolate at moving poles, following an idea of Cochrane.\first{13} The bounds stay effective down to \(877\) by varying the rectangles. For the remaining primes we normalize four marks and exploit the symmetries of their cross ratio. The smaller search extends the resulting partial cliques. The larger one excludes a counterexample by bounding the size of a clique in an auxiliary graph. The prime counts below \(1301\), starting at \(29\), are \(44,97,61\) in ascending order of the intervals. Trial division checks that the ranges leave no prime uncovered.
+In the first two ranges the signed equation supplies low-degree relations. A fractional linear component is the only way enough marks can survive. For prime parameters the binomial support has no missing digits, so instead we interpolate at moving poles, following an idea of Cochrane.\first{14} The bounds stay effective down to \(877\) by varying the rectangles. For the remaining primes we normalize four marks and exploit the symmetries of their cross ratio. The smaller search extends the resulting partial cliques. The larger one excludes a counterexample by bounding the size of a clique in an auxiliary graph. The prime counts below \(1301\), starting at \(29\), are \(44,97,61\) in ascending order of the intervals. Trial division checks that the ranges leave no prime uncovered.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{main}]
-Apply Lemma~\ref{conc} and Proposition~\ref{criterion}. For \(q<25\) the direct orbit computation in Appendix~\ref{small} gives the table. At \(3,5,7\) the constructions lie in the same orbit. At \(9,11,13,17,19,23\) the fifteen additional orbits account for the excess over two.
+For \(q\ge25\), Lemma~\ref{conc} and Proposition~\ref{criterion} show that every noncollinear \(m\)-clique is one of the two maximal models. In particular a larger clique must be collinear, since otherwise we could retain a noncollinear triple in an \(m\)-subset. Collinear \(m\)-cliques extend to a line. For \(q<25\) the direct orbit computation in Appendix~\ref{small} gives the table. At \(3,5,7\) the constructions lie in the same orbit. At \(9,11,13,17,19,23\) the fifteen additional orbits account for the excess over two.
+\end{proof}
+
+\subsection{Counting cliques and forgetting the pole}
+Write \(G=q^2(q^2-1)/2\) for the order of the group of translations and square dilations. The two orbits in Theorem~\ref{main} have cardinalities
+\[
+            G/(1+\epsilon)\quad\text{and}\quad G/d=q^2(q-1),
+\]
+respectively. Indeed, the stabilizer of \(D_\alpha\) preserves \(L\) and the exterior singleton or pair. Its translation term vanishes by taking the midpoint in the two-point case, or by comparing the \(L\)-coordinates of \(\alpha\) in the one-point case. This leaves the identity and, when \(\epsilon=1\), negation. For \(A_\alpha\) the stabilizer preserves the unique rich subline \(\alpha Q\) and hence the \(d\) marks \(\alpha Q_0\) on it. Their centroid is zero since \(p\nmid d\). The multipliers are precisely \(Q_0\). These counts hold already at \(q\ge9\) and also follow from the full stabilizer orders recorded by Brouwer\refn{6} and by Brouwer et al., \href{https://arxiv.org/pdf/2503.09914v2\#page=4}{p.~4 of the preprint}.\refn{10}
+
+There is a graph in which one can actually move the pole. The Taylor extension has vertices \((x,s)\) for \(x\in E\cup\{\infty\}\), \(s=\pm1\). Vertices over distinct \(x,y\) are adjacent if \(st=\chi(x-y)\), where \(s,t\) are their signs and the right side is defined to be \(1\) when one base point is infinite. There are no other edges.
+
+\begin{cor}[Goryainov's Taylor extension conjecture\first{15}]\label{taylor}
+For \(q\ge25\), the second largest size of a maximal clique in this graph is \(m+1\), and all such cliques form one orbit.
+\end{cor}
+\begin{proof}
+The simultaneous sign change and the square affine maps preserve adjacency. So does inversion on the base, interchanging zero and infinity, multiplying the sign at \(x\ne0,\infty\) by \(\chi(x)\) and leaving the other signs unchanged. For two nonzero finite points this is the difference formula for reciprocals. For an edge at zero or infinity the factor interchanges the two adjacency rules. These maps act transitively on vertices. The neighbors of \((\infty,+1)\) induce the positive copy of \(P(q^2)\). Deleting this vertex gives a bijection from maximal cliques through it to maximal cliques of its neighborhood, lowering the size by one. By Theorem~\ref{main} only two types need be joined. Translate the positive lift of \(D_\alpha\) by \(-\alpha\) and invert, keeping the positive pole in the augmented set. All nonzero differences from \(\alpha\) were squares. The finite result is therefore the positive lift of \(C_\alpha\), affinely equivalent to \(A_\alpha\) by Section~\ref{models}.
 \end{proof}
 
 \section{Two orbits, one branch divisor}\label{curves}
 A graph automorphism must preserve the marked infinity. A change of variable on a hyperelliptic curve can move it. This distinction explains why the following classification has only one class at the second genus for each sign.
 
 \begin{theorem}\label{genus}
-Over \(E\), let \(q\ge25\). Among smooth geometrically connected hyperelliptic curves attaining either Hasse--Weil extreme, the two largest distinct genera are
+Over \(E\), let \(q\ge25\). Among smooth projective geometrically connected hyperelliptic curves attaining either Hasse--Weil extreme, the two largest distinct genera are
 \[
  g_1=(q-1)/2,\qquad g_2=\lfloor(q+1)/4\rfloor .
 \]
@@ -180,18 +190,20 @@ At each genus there is one \(E\)-isomorphism class for each sign. At \(g_1\) the
 \]
 The maximal curve at \(g_2\) has equation \(y^2=x^\epsilon(x^d-1)\).
 \end{theorem}
-The upper genus and its classification are classical.\first{14} Both candidate equations for the next genus arise as quotients. On \(y^2=x^{q+1}-1\) take \((X,Y)=(x^2,y)\) or \((x^2,xy)\), according to parity. The point requiring proof is that nothing intervenes and no other branch configuration occurs.
+The upper genus and its classification are classical.\first{16} Both candidate equations for the next genus arise as quotients. On \(y^2=x^{q+1}-1\) take \((X,Y)=(x^2,y)\) or \((x^2,xy)\), according to parity. The point requiring proof is that nothing intervenes and no other branch configuration occurs.
 
 \begin{proof}[Proof of Theorem~\ref{genus}]
 \emph{Why a clique appears.} Write \(S(F)\) for the sum of \(\chi(F(x))\) over \(E\), with \(\chi(\operatorname{lc} F)\) added in even degree. A squarefree model \(y^2=F(x)\), of degree \(2g+1\) or \(2g+2\), has \(q^2+1+S(F)\) points, by counting the fibers including infinity. Conversely a degree-two cover in odd characteristic has such a model by removing square factors. The genus-zero quotient has a rational point over a finite field.
 
-Suppose \(|S(F)|=2gq\) and \(g\ge2\). By the Frobenius criterion for extremal curves\refn{14} the \(q^2\)-Frobenius of the Jacobian is multiplication by \(q\) or \(-q\). Hence all two-torsion is rational. The class of the difference of two distinct ramification points determines their unordered pair. Indeed, relative to a fixed ramification point \(W\), it equals the class of their sum minus \(2W\). Two distinct effective divisors in the same degree-two class would move in the hyperelliptic pencil, whereas a sum of two different ramification points is not a fiber. Thus Frobenius fixes every pair, hence every ramification point.
+For \(g\ge2\) the degree-two pencil is unique. Two inequivalent pencils would give a birational image of bidegree \((2,2)\) and arithmetic genus one, since otherwise the joint map would have degree two and both pencils would factor through the same degree-one projections. Thus an isomorphism descends to a projectivity of the branch lines.
 
-Put one branch point at infinity. A nonsquare twist reverses the sign of \(S(F)\), hence also the Frobenius scalar. Twist if necessary so the scalar is \(1\bmod4\), making all four-torsion rational. By the four-torsion criterion of Ohashi,\first{15} differences sharing a branch point have square ratio. All pairwise differences consequently have a common square class, and a dilation puts the finite branch points in a clique. The formal proof derives the reduction directly from character sums.
+Suppose \(|S(F)|=2gq\) and \(g\ge2\). By the Frobenius criterion for extremal curves\refn{16} the \(q^2\)-Frobenius of the Jacobian is multiplication by \(q\) or \(-q\). Hence all two-torsion is rational. The class of the difference of two distinct ramification points determines their unordered pair. Indeed, relative to a fixed ramification point \(W\), it equals the class of their sum minus \(2W\). Two distinct effective divisors in the same degree-two class would move in the hyperelliptic pencil, whereas a sum of two different ramification points is not a fiber. Thus Frobenius fixes every pair, hence every ramification point.
+
+Put one branch point at infinity. A nonsquare twist reverses the sign of \(S(F)\), hence also the Frobenius scalar. Twist if necessary so the scalar is \(1\bmod4\), making all four-torsion rational. By the four-torsion criterion of Ohashi,\first{17} differences sharing a branch point have square ratio. Since \(-1\) is square in \(E\), all pairwise differences consequently have a common square class, and a dilation puts the finite branch points in a clique. The formal proof derives the reduction directly from character sums.
 
 \Hd{Excluding intermediate genera.} Put \(v=m,\ e=1+\epsilon\).
 
-The trivial bound \(2gq=|S(F)|\le q^2+1\) gives \(2g\le q-1\) by parity. Assume now \(g\ge2\). The preceding argument puts the branch points at infinity and a clique \(S\) of \(s=2g+1\) points in \(E\). A change of coordinates is harmless. A homogeneous squarefree form of degree \(2g+2\) has a well-defined character at each projective point, since rescaling a representative gives a square. A projective change permutes the summands. Two such forms with the same branch points are scalar multiples. Thus for \(P(X)=\prod_{x\in S}(X-x)\) we still have
+The elementary bound \(2gq=|S(F)|\le q^2+1\) gives \(2g\le q-1\) by parity. Assume now \(g\ge2\). The preceding argument puts the branch points at infinity and a clique \(S\) of \(s=2g+1\) points in \(E\). A change of coordinates is harmless. A homogeneous squarefree form of degree \(2g+2\) has a well-defined character at each projective point, since rescaling a representative gives a square. A projective change permutes the summands. Two such forms with the same branch points are scalar multiples. Thus for \(P(X)=\prod_{x\in S}(X-x)\) we still have
 \[
              \left|\sum_{z\in E}\chi(P(z))\right|=(s-1)q .       \tag{4.1}
 \]
@@ -233,16 +245,41 @@ together with \(u\) and, when \(e=2\), also \(u^q\). The second model is the fir
 
 \end{proof}
 
+\Hd{The smaller fields.}
+For \(7\le q<25\) the same two genera occur, with the same uniqueness assertion except at \(q=17\), where there are two classes per sign at \(g_2=4\). This exceptional count was obtained by Kudo and Harashita.\first{18} Here one can see which of the extra Paley orbits produce it.
+
+In fact the proof through the sharpness calculation works for \(q\ge7\). Only the identification of the branch set at \(s=m\) used \(q\ge25\). For the extra rows of Appendix~\ref{small}, in their listed order within each block, (4.1) has the following signed sums before taking absolute values.
+\[
+\begin{array}{c|r|l}
+ q &(m-1)q& \displaystyle\sum_{z\in E}\chi\Big(\prod_{x\in S}(z-x)\Big)\\ \hline
+9&36&-4\\
+11&66&18\\
+13&78&-30,-30\\
+17&136&8,-136,-136,8,-8,8,-8\\
+19&190&110,62\\
+23&276&84,84
+\end{array}
+\]
+For each \(z\notin S\) the summand is \((-1)^{\sum_{x\in S}\log_g(z-x)}\) with \(g\) as in Appendix~\ref{small}. The absolute value is invariant under affine semilinear changes. The two surviving rows at \(17\) are rows 4 and 5 of the full block. Write \(W_i\) for their sets with infinity adjoined and use \(g^2=g+7\). Direct substitution gives
+\[
+  g^{26}/W_4=W_5,\qquad
+  (W_4-g^2)/(1-g^2)=W_4^{17},\qquad
+  (W_4-g^{78})/(g^{24}-g^{78})=W_4,
+\]
+where the power acts pointwise and the maps are projective. The first two identities account also for all Frobenius images. This gives one additional projective class, distinct because \(R=6<9\). The third identity exhibits a nontrivial symmetry.
+
+For the standard branch set at \(g_2\) and \(q\ge9\) one can read off the full geometric automorphism group modulo the hyperelliptic involution. It is cyclic of order \(d\) if \(\epsilon=0\) and dihedral of order \(2d\) otherwise. Indeed, any geometric projectivity preserving the branch set is defined over \(E\), by the images of three rational points. It preserves the unique rich subline \(Q\), hence the exterior singleton or pair. After composing with inversion if needed, it fixes infinity. The centroid of \(\mu_d\) then forces the translation term to vanish. All rotations by \(\mu_d\) work, as does inversion in the two-point case. Every such projectivity lifts over \(E\), since a nonsquare multiplier of the homogeneous form would reverse the nonzero deviation. The two lifts differ by the hyperelliptic involution.
+
 \begin{cor}\label{aut}
-For \(q\ge25\), a maximal hyperelliptic curve with no geometric automorphisms beyond the hyperelliptic involution and the identity has genus at most \(\lfloor(q+1)/4\rfloor-1\).
+For \(q\ge7\), a maximal hyperelliptic curve with no geometric automorphisms beyond the hyperelliptic involution and the identity has genus at most \(\lfloor(q+1)/4\rfloor-1\).
 \end{cor}
 \begin{proof}
-At \(g_1\) use a nontrivial translation on the subline. At \(g_2\) use multiplication by a nontrivial \(d\)-th root of unity. Each preserves the branch divisor and lifts over the algebraic closure, since the transformed homogeneous form differs by a scalar. This excludes both genera.
+At \(g_1\) use a nontrivial translation on the subline. At \(g_2\) use multiplication by a nontrivial \(d\)-th root of unity. For the extra type at \(17\) use the third identity above. Each preserves the branch divisor and lifts over the algebraic closure, since the transformed homogeneous form differs by a scalar. This excludes both genera.
 \end{proof}
-Thus, in the notation of Borges and Reis, \(\mu(q)\le \lfloor(q+1)/4\rfloor-1\).\first{16} We do not determine its exact value.
+Thus, in the notation of Borges and Reis, \(\mu(q)\le \lfloor(q+1)/4\rfloor-1\).\first{19} We do not determine its exact value.
 
 \section{The next distinct size}\label{third}
-The two families of Theorem~\ref{main} use a single conjugate pair off a subline, with one or both points present. Two pairs lead to a varying size. The parameter that survives is a norm of a cross ratio. This part uses only the large-field structure theorem\refn{11} and is independent of the finite searches.
+The two families of Theorem~\ref{main} use a single conjugate pair off a subline, with one or both points present. Two pairs lead to a varying size. The parameter that survives is a norm of a cross ratio. This part uses only the large-field structure theorem\refn{12} and is independent of the finite searches.
 
 \begin{theorem}\label{spectrum}
 For \(r\in L\setminus\{0,1\}\), let
@@ -258,10 +295,10 @@ For all sufficiently large odd prime powers \(q\), the distinct sizes at least \
 In particular the third largest distinct size equals \(\max_r L_r\).
 \end{theorem}
 
-Martin and Yip\first{17} construct large cliques by combining exterior points with their common neighbors in the subfield. To obtain an exact list one must both account for every possible completion and realize every parameter in the formula.
+Martin and Yip\first{20} construct large cliques by combining exterior points with their common neighbors in the subfield. To obtain an exact list one must both account for every possible completion and realize every parameter in the formula.
 
 \begin{proof}[Proof of Theorem~\ref{spectrum}]
-\emph{Reduction to two pairs.} Write \(T=L\), \(w=(q-1)/2\) and \(N(z)=z\bar z\). By the structure theorem at positive density (Theorem~1.2)\refn{11} with \(k=6,\ b=1\) and \(q/5>q/6\), every maximal clique of size at least \(q/5\) has a reciprocal chart in which at most two conjugate pairs are represented outside \(T\), since \(2^t\le6\) for the number \(t\) of pairs. The chart preserves size and maximality. The real part is the full set \(B(V)\) of common neighbors in \(T\) of one representative from each pair.
+\emph{Reduction to two pairs.} Write \(T=L\), \(w=(q-1)/2\) and \(N(z)=z\bar z\). By the structure theorem at positive density (Theorem~1.2)\refn{12} with \(k=6,\ b=1\) and \(q/5>q/6\), every maximal clique of size at least \(q/5\) has a reciprocal chart in which at most two conjugate pairs are represented outside \(T\), since \(2^t\le6\) for the number \(t\) of pairs. The chart preserves size and maximality. The real part is the full set \(B(V)\) of common neighbors in \(T\) of one representative from each pair.
 
 Conversely let \(V\) be a clique of one or two exterior representatives, no two conjugate. Then \(V\cup B(V)\) is a clique. No new exterior pair can occur in a maximal extension when \(q\) is large. Indeed, for any \(j\le3\) representatives of distinct pairs,
 \[
@@ -279,19 +316,7 @@ For two different exterior pairs choose \(u,v\) representing them. Set
  z=(v-u)/(v-\bar u),\quad r=N(z),\quad
  H_r=\#\{y:N(y)=r,\ \chi_E(y/(1-y))=(-1)^{w+1}\},
 \]
-where \(\chi_E\) denotes the square sign extended by zero. Then \(r\ne0,1\), since \(N(v-u)-N(v-\bar u)=(v-\bar v)(u-\bar u)\). Conversely for fixed \(u\) and any \(r\in T\setminus\{0,1\}\), pick \(z\) of norm \(r\). Such \(z\) always exists. Each norm fiber has at most \(q+1\) elements, so missing even one value would imply \(q^2\le(q-1)(q+1)\). The inverse \(v=(u-z\bar u)/(1-z)\) lies outside both \(T\) and the pair of \(u\), by substitution. Also \(v-u=(u-\bar u)z/(1-z)\), so \(z\) is counted by \(H_r\) precisely when \(v\) is adjacent to \(u\).
-
-As \(x\) runs over \(T\cup\{\infty\}\), the value \(y=z(x-\bar u)/(x-u)\) fills the norm-\(r\) fiber once. For finite \(x\),
-\[
-        y/(1-y)=\frac{v-u}{u-\bar u}\frac{x-\bar u}{x-v}.
-\]
-Thus \(y\) contributes to \(H_r\) precisely if \(\chi_E(v-u)=\sigma_u(x)\sigma_v(x)\), also at infinity. If the chosen pair is nonadjacent, the two sign vectors differ somewhere. Indeed the two positive affine sets each have size \(w\) and their intersection has size at most \(q/4+q/32<w\) by the character bound. The differing entry supplies a counted \(y\). Replacing \(z\) by this \(y\) in the inverse formula gives an adjacent pair at the \textbf{same} \(r\).
-
-Choose such an adjacent pair. Agreement of balanced sign vectors gives equal numbers of double positives and double negatives, so \(H_r=2(|B(\{u,v\})|+1)\). The sign of \(v-\bar u\) is \(r^w\), as \(v-u\) is a square, and the other cross difference has the same sign by conjugation and negation. Hence each conjugate may and must be added exactly when \(q\equiv3\bmod4\) and \(r^w=1\). If both are added they are mutually adjacent by conjugation. They meet all the real marks already. Writing \(b_r=4\) in this case and \(2\) otherwise, the size is
-\[
-                 H_r/2+b_r-1.
-\]
-The estimate \(\left||B(\{u,v\})|-q/4\right|\le q/32\) puts this size in \([q/5,q/3]\), even allowing the four exterior points.
+where \(\chi_E\) denotes the square sign extended by zero. Then \(r\ne0,1\), since \(N(v-u)-N(v-\bar u)=(v-\bar v)(u-\bar u)\). Conversely for fixed \(u\) and any \(r\in T\setminus\{0,1\}\), pick \(z\) of norm \(r\). Such \(z\) always exists. Indeed, the nonzero fibers are cosets of \(Q\), which has order \(q+1\). For \(r\ne0,1\) the inverse \(v=(u-z\bar u)/(1-z)\) lies outside both \(T\) and the pair of \(u\), by substitution. Also \(v-u=(u-\bar u)z/(1-z)\), so \(z\) is counted by \(H_r\) precisely when \(v\) is adjacent to \(u\).
 
 \Hd{Removing the quadratic extension.}
 
@@ -305,18 +330,97 @@ so this sign condition says exactly that \(\chi_E(x/(1-x))=(-1)^{w+1}\), using \
 \[
               H_r+(q-3-A_r)=2w,\qquad H_r=A_r+2.
 \]
-This proves evenness of \(A_r\), gives exactly the \(L_r\), and proves both directions of the size list. Nonemptiness of the parameter set and existence of exterior points follow from \(q>2\). The third largest distinct size is the maximum of the \(L_r\), since both displayed larger values occur, are distinct, and exceed \(q/3\).
+In particular \(H_r>0\), so we can choose \(z\) giving an adjacent pair at the specified parameter.
+\Hd{Completing the pair.} As \(x\) runs over \(T\cup\{\infty\}\), the value \(y=z(x-\bar u)/(x-u)\) fills the norm-\(r\) fiber once. For finite \(x\),
+\[
+        y/(1-y)=\frac{v-u}{u-\bar u}\frac{x-\bar u}{x-v}.
+\]
+Thus \(y\) contributes to \(H_r\) precisely if \(\chi_E(v-u)=\sigma_u(x)\sigma_v(x)\), also at infinity.
+
+Agreement of balanced sign vectors gives equal numbers of double positives and double negatives, so \(H_r=2(|B(\{u,v\})|+1)\). The sign of \(v-\bar u\) is \(r^w\), as \(v-u\) is a square, and the other cross difference has the same sign by conjugation and negation. Hence each conjugate may and must be added exactly when \(q\equiv3\bmod4\) and \(r^w=1\). If both are added they are mutually adjacent by conjugation. They meet all the real marks already. Writing \(b_r=4\) in this case and \(2\) otherwise, the size is
+\[
+                 H_r/2+b_r-1.
+\]
+The estimate \(\left||B(\{u,v\})|-q/4\right|\le q/32\) puts this size in \([q/5,q/3]\), even allowing the four exterior points.
+
+Substituting \(H_r=A_r+2\) proves evenness of \(A_r\), gives exactly the \(L_r\), and proves both directions of the size list. Nonemptiness of the parameter set and existence of exterior points follow from \(q>2\). The third largest distinct size is the maximum of the \(L_r\), since both displayed larger values occur, are distinct, and exceed \(q/3\).
 \end{proof}
 
+\subsection{How many cliques occur at a given size?}
+The same norm count gives multiplicities, even when several parameters produce one size.
 
-\section{Two questions on integral point sets}\label{integral}
-Suppose \(q\equiv3\bmod4\). Identifying \((x,y)\) with \(x+iy\) for \(i^2=-1\) identifies squared distance with the norm of a difference. The norm is a square in \(L\) exactly when the difference is a square in \(E\). Thus maximal integral point sets are maximal cliques, and the plane permutations preserving integral distance are precisely the graph automorphisms. Write \(a(q,n)\) for the number of their orbits at size \(n\).
+\begin{prop}\label{mult}
+For all sufficiently large \(q\) and \(q/5\le n\le q/3\), the number of maximal cliques of size \(n\), counted as sets of vertices, is
+\[
+                    4G(n+1)\sum_{r:\,L_r=n}\frac{1}{b_r^2}.
+\]
+\end{prop}
+\begin{proof}
+Fix \(b\in\{2,4\}\) exterior marks. The distinguished subline has \(R=n+1-b>6\) marks. Every other subline has at most \(2+b\). Any two projectivities taking the distinguished subline to \(\widehat L\) differ on the target by an element of \(\mathrm{PGL}_2(L)\), as is seen on three points. They therefore give the same pairing by conjugation. First count the cliques in which infinity is on the distinguished subline. There are \(q(q+1)/2\) possible affine lines of square direction. Fix a square affine normalization of each to \(L\). For each parameter with \(L_r=n,\ b_r=b\), there are \(q(q-1)\) choices of \(u\), then \(H_r=2R\) choices of \(v\). Thus the number of ordered records per parameter is \(2GR\). On forgetting the pair, each clique occurs \(b^2/2\) times, since one chooses an ordered representative from each of the two classes, in either order. This division is made \emph{after} summation, since changing representatives may change \(r\).
+
+Finally, mark one of the \(R\) points on the rich subline of any augmented clique. Interchange that mark \(t\) with infinity by \(x\mapsto t+1/(x-t)\), retaining the label \(t\), and use the identity at infinity. This is an involution onto the cliques with infinity on the rich subline and an arbitrary one of their \(n+1\) points marked. Thus the first count must be multiplied by \((n+1)/R\). Summing over \(b\) proves the formula.
+\end{proof}
+
+\subsection{An integer formula for the third size}
+The search over \(r\) can be removed entirely. For \(N\in4\mathbb Z_{>0}\) put \(t=q+1-N\). Let \(\mathcal N_q\) consist of the \(N\) with \(|t|\le2\sqrt q\) satisfying one of
+\[
+\begin{aligned}
+ &p\nmid t,\\
+ &t=0\ \text{and \(q\) is not a square},\\
+ &q=u^2,\quad u\equiv1\bmod4,\quad t=2u
+       \quad\text{for a signed integer \(u\)}.
+\end{aligned}
+\]
+\begin{theorem}\label{integer}
+For every odd prime power \(q\), the set of values \(L_r\) is
+\[
+ \{N/4+1:N\in\mathcal N_q\}\ \cup\
+ \{N/4+3:N\in\mathcal N_q,\ 8\mid N,\ q\equiv3\bmod4\}.
+\]
+For sufficiently large \(q\), put \(U_j=j\lfloor(q+1+2\sqrt q)/j\rfloor\) for \(j=4,8\), and let \(M_j\) be \(U_j\) if it belongs to \(\mathcal N_q\) and \(U_j-j\) otherwise. The third largest distinct size of a maximal clique is
+\[
+ \begin{cases}
+  1+M_4/4 & q\equiv1\bmod4,\\
+  \max\{1+M_4/4,\,3+M_8/4\} & q\equiv3\bmod4 .
+ \end{cases}
+\]
+In particular it is \(q/4+\sqrt q/2+O(1)\), uniformly in the characteristic.
+\end{theorem}
+\begin{proof}
+Set \(\lambda=1/r\). Substitution \(x=rX\) changes the cubic in \(A_r\) to \(r^4X(X-1)(X-\lambda)\). The Legendre curve \(Y^2=X(X-1)(X-\lambda)\) therefore has \(N=2A_r+4\) rational points over \(L\), including infinity and the three roots.
+
+The possible orders are exactly \(\mathcal N_q\). Indeed, Waterhouse's classification\first{21} gives all ordinary traces and, among even supersingular traces compatible with \(4\mid N\), just zero for nonsquare \(q\) and \(\pm2\sqrt q\) for square \(q\). In the nonsquare case the divisibility forces \(q\equiv3\bmod4\), so the trace-zero case applies. In the square case \(4\nmid q+1\) rules out zero. The other exceptional nonzero traces are odd. By Auer and Top,\first{22} every such order is realized by a Legendre curve except \((u+1)^2\) in the square case with \(u\equiv1\bmod4\). The retained endpoint is \((u-1)^2\).
+
+Only for \(q\equiv3\bmod4\) do we need the square class of \(\lambda\). Ahmadi and Granger give a stronger parameter count.\first{23} Here is a direct argument for the existence statements. Orient the edge between roots \(a,b\) from \(a\) to \(b\) if \(b-a\) is square. Normalizing this edge to \(0,1\) preserves the order, since the change \(X=a+(b-a)X'\) scales the new cubic by a square. A vertex with one outgoing edge always exists and yields a nonsquare third root. A square third root is possible precisely when there is a source, equivalently a sink. At a sink \(c\), the two differences \(c-a,c-b\) are squares. By the halving criterion\refn{22} this is exactly the divisibility of some nonzero rational two-torsion point by two in the rational group. Since all two-torsion is rational, this occurs exactly when \(8\mid N\). This proves the first assertion, including both directions of the extra term.
+
+For large \(q\) the two candidates \(U_j,U_j-j\) lie in the Hasse interval. If the first fails, its trace is divisible by \(p\), so the second trace is prime to \(p\). Thus \(M_j\) is the largest admissible multiple of \(j\). Apply Theorem~\ref{spectrum}.
+\end{proof}
+
+\section{Maximal integral point sets}\label{integral}
+Suppose \(q\equiv3\bmod4\). Identifying \((x,y)\) with \(x+iy\) for \(i^2=-1\) identifies squared distance with the norm of a difference. The norm is a square in \(L\) exactly when the difference is a square in \(E\). Thus maximal integral point sets are maximal cliques, and the plane permutations preserving integrality of squared distances are precisely the graph automorphisms. Write \(a(q,n)\) for the number of their orbits at size \(n\).
+
+Write \(\ell(q)\) for the least size and \(r(q)=2\lfloor(q+1)/8\rfloor+5\). We use the numbering of the second arXiv version throughout.\refn{11}
 
 \begin{cor}\label{kk}
-In \href{https://arxiv.org/pdf/0804.1285v2\#page=11}{Kiermaier and Kurz, Conjecture~3}\refn{10}, part (d) holds and part (b) fails.
+In \href{https://arxiv.org/pdf/0804.1285v2\#page=11}{Kiermaier and Kurz, Conjecture~3}, parts (a) and (b) are false and parts (c) and (d) are true. In particular, for every \(q\equiv3\bmod4\) with \(q\ge103\), there are maximal integral point sets of both sizes
+\[
+                   (q+1)/4+5,\qquad (q+1)/4+6.
+\]
 \end{cor}
 \begin{proof}
-Theorem~\ref{main} gives \(a(q,(q+3)/2)=2\) for \(q\ge27\), as required in (d). Part (b) predicts that consecutive sizes cannot both occur starting at \(n\ge 2\lfloor(q+1)/8\rfloor+5\). At \(q=67\) this threshold is \(21\). Take separately
+Part (c), the second size \((q+3)/2\) for \(q>3\), follows from the gap theorem.\refn{5} Theorem~\ref{main} gives exactly two orbits there for \(q\ge27\), proving (d).
+
+Part (a) predicts every integer from \(\ell(q)\) to \(r(q)\). For all sufficiently large \(q\), the uniform dyadic approximation\refn{12} with precision \(1/32\) puts every maximal size divided by \(q\) within \(1/32\) of a power \(2^{-j}\), and realizes a size within that distance of \(1/8\) in density. Hence \(\ell(q)\le 5q/32\), while \(\lceil q/5\rceil\) is missing, since \(5q/32<q/5\le\lceil q/5\rceil\le q/5+1<7q/32\) for \(q\ge54\).
+
+Part (b) forbids consecutive sizes starting at \(n\ge r(q)\). For \(q\ge103\) the traces \(-16,-20\) are in the Hasse interval, and ordinary since \(p\equiv3\bmod4\). The orders \(N=q+1+16,q+1+20\) are multiples of four. By the proof of Theorem~\ref{integer} choose a nonsquare parameter for each order. The identities \(H_r=A_r+2=2(|B(\{u,v\})|+1)\) for adjacent representatives hold in every odd order, before any appeal to the asymptotic classification. Thus we obtain adjacent exterior points and \(N/4-1\ge(q+13)/4\) common base neighbors. No conjugate can be added. To exclude a third pair without an asymptotic cutoff, expand the product of three indicators as in Section~\ref{third}. Each single sum is \(-1\). Each of the three quartics gives at most \(2\sqrt q-1\), and the sextic at most \(4\sqrt q-1\), by Hasse--Weil with two points at infinity. Thus three tests retain at most
+\[
+                    (q-7+10\sqrt q)/8 <(q+13)/4,
+\]
+since \(q+33>10\sqrt q\). The two sets are maximal, with the claimed sizes, and the smaller size is at least \(r(q)\).
+\end{proof}
+
+\Hd{A small witness to (b).} At \(q=67\) the threshold is \(21\). Take separately
+
 \[
  U_1=\{(0,\pm1),(0,\pm2)\},\qquad U_2=\{(0,1),(1,22)\}.
 \]
@@ -332,22 +436,61 @@ Call the resulting sets \(S_1,S_2\). Here is the entire finite test, with all ar
  b_j(x,y)=\#\{(a,b)\in S_j:(x-a)^2+(y-b)^2\notin R\}.
 \]
 The maximum on \(S_j\) is zero in both cases. The minima on the complements are \(2,1\), respectively. This proves integrality and maximality, giving sizes \(21,22\). Lean independently verifies both cardinalities and the equivalence \(b_j(x,y)=0\iff (x,y)\in S_j\).
+
+\subsection{An even size with no successor}
+\begin{theorem}\label{parity}
+\href{https://arxiv.org/pdf/0804.1285v2\#page=8}{Conjecture~2 of Kiermaier and Kurz}\refn{11} fails. At \(q=3^{151}\), the third largest distinct size of a maximal integral point set is
+\[
+            n=(q+1)/4+\lfloor\sqrt q/2\rfloor+1.
+\]
+This size is even and \(a(q,n+1)=0\).
+\end{theorem}
+\begin{proof}
+The conjecture predicts that an even size has a successor whenever \(q\notin\{9,13\}\). First consider the arithmetic. Write \(a=(q+1)/4\) and \(J=\lfloor\sqrt q/2\rfloor\). Here \(q\equiv3\bmod8\), so \(a\) is odd. Squaring the endpoints gives \(4J^2<q<4(J+1)^2\) for
+\[
+                  J=526774490438124034348714302172053826
+                   \equiv4\bmod6.
+\]
+The trace \(-4J\) is ordinary, so \(n=a+J+1\) occurs in the first list of Theorem~\ref{integer} and is its largest entry. To reach \(n+1\) or \(n+2\) in the second list would require traces \(-4(J-1)\) or \(-4J\), respectively. The first is nonzero and divisible by three, and the second gives an order \(4\bmod8\). Larger entries exceed the Hasse bound. We must still justify the size classification at this \emph{specified} field.
+
+\Hd{A finite threshold.} We check the estimates in the proof of the positive-density theorem,\refn{12} Sections~2--4, for any clique of cardinality \(v>q/4\) at this \(q\). Put \(Q=\sqrt q,\ h_0=8,\ D=(q-1)/2+8\) in the pair interpolation there. Here \(D<q\) and \(2D=q+15<h_0v\). Let \(\mathcal R\) be the indices \(0\le r<D\) with \(\binom Dr\not\equiv0\bmod3\). The last three ternary digits of \(D\) are \(210\), preceded by 148 ones. Lucas’s theorem gives
+\[
+  |\mathcal R|=6\cdot2^{148}-1,\qquad
+  s=\left\lfloor\frac{12h_0^2\cdot153q}{|\mathcal R|}\right\rfloor+1<Q/10^4.
+\]
+Use \(U=h_0s\), take \(B\) the least power of three at least \(2(U+h_0)\), so that \(B=3^{70}\), and put \(W=B+U<56s+48<Q/100\). Thus \(B,U<q\). The coefficient bound gives at most
+\((q+2D)4h_0^2s\cdot153q<q|\mathcal R|s^2\) constraints. The long digit block argument of Section~3 of that paper applies since \(B\mid q\), \(D\bmod B=(B-1)/2+h_0\), and \(vU>qs\). It supplies a nonzero relation of bidegree at most \((W,s-1)\) on the marks \((z,z^q)\).
+
+The cost of intersecting components with their conjugate transposes and discarding components with few marks is at most
+\[
+             W^2+(s-1)^2+10(s-1)Q<q/500.
+\]
+Consequently some geometrically irreducible component of bidegree \((f,f)\), \(1\le f\le s-1\), carries \(M>10fQ\) marks. For the moving determinant of Section~4 there, put \(m_0=\lfloor Q\rfloor,\ j=\lfloor m_0/2\rfloor,\ w=(q-1)/2\) and \(L_i=f(2i+2-f)\). We have \(m_0-j\ge f\), \(j>Q/3\), \(L_{m_0-j}/L_{m_0}>1/3\) and
+\[
+ M>\max\{2(2m_0+1)f,2L_{m_0}\},\qquad
+ MjL_{m_0-j}>\tfrac{10}{9}fqL_{m_0}>2fwL_{m_0}.
+\]
+These are the evaluation and strict pole-degree inequalities. The odd-order argument on a separable projection applies since \(f<q\), and gives \(f=1\).
+
+The resulting subline puts at least \(M-1>4Q\) vertices in \(L\) after changing the pole. In a maximal clique let \(R\) be the number there and \(t\) the number of exterior pairs represented. The moment inequality \(tR\le q+2tQ\) of Section~2 of the same paper gives \(t<Q/2\), so \(R\ge v-2t>q/4-Q\). Three distinct tests retain at most \(q/8+5Q\), too few. Conversely two retain at least \(q/4-5Q>q/8+5Q\), excluding a third in every completion. This proves both directions needed from Theorem~\ref{spectrum} above \(q/4\). The only larger sizes than \(n\) are therefore \(m\) and \(q\), both greater than \(n+1\).
 \end{proof}
+
 \section{Computations and formal proofs}\label{audit}
 
-The \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/tree/1c4ca902ed6deed33c44a3931137da327fe83e78}{companion repository} contains the proof sources and the finite computations. From its \texttt{computation} directory run \texttt{python -B replay.py} with each of the arguments \texttt{small}, \texttt{cpu}, \texttt{gram} and \texttt{systems}. The additional command \texttt{index} checks rank coverage without recomputing the matrix products. In preparing the article we checked coverage for all 97 primes and repeated the full Gram arithmetic at \(251,257,263\). The remaining product tests rely on the original successful executions. A transcript alone does not certify a single Gram inequality.
+The \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/tree/6d3766cc4465094b33bc95e4b4a304a44c83070d}{companion repository} contains the proof sources and the finite computations. From its \texttt{computation} directory run \texttt{python -B replay.py} with each of the arguments \texttt{small}, \texttt{cpu}, \texttt{gram} and \texttt{systems}. The additional command \texttt{index} checks rank coverage without recomputing the matrix products. In preparing the article we checked coverage for all 97 primes and repeated the full Gram arithmetic at \(251,257,263\). We also replayed rank zero at \(863\) (\texttt{wide}), exercising the wide matrix code at padded width \(23{,}360\). The remaining product tests rely on the original successful executions. A transcript alone does not certify a single Gram inequality.
 
 The formalization uses Lean 4.36.0 and a pinned Mathlib. The nonprime range from 25 and the prime range from 1301 are unconditional in Lean. The combined theorem takes the finite prime range as an explicit premise. Small orbit enumeration and the other finite prime calculations are external to Lean. The formal statements for curves concern squarefree polynomials, character sums and changes of branch coordinates. The interpretation in terms of Jacobians and automorphisms is given in Section~\ref{curves}.
 
-\Hd{Two proofs for large primes.} Appendix~B uses a dimension estimate for three rectangles that continues below \(1301\) with different parameters. Lean constructs equations in six bidegrees and removes common factors in stages. It proves the same classification independently of the line-bundle arguments and numerical bounds in B.2--B.6.
+The Taylor orbit proof uses the two-model classification. The incidence counts take the geometric fiber sizes as input. For the Legendre curves, the order and halving criteria are explicit hypotheses. At \(3^{151}\) Lean verifies finite interpolation and concentration, using integer square roots and a character bound at precision \(1/24\). Given the order criterion, it proves that \(n\) occurs and \(n+1\) does not. With the halving criterion it proves the exact third size. For \(q\equiv3\bmod4,\ q\ge103\), the two ordinary orders and the Hasse--Weil bound on three tests are inputs to the formal construction. The norm identification transfers the clique sizes to the plane over the subfield. The stabilizer computations and small branch enumeration are outside Lean.
 
+\Hd{Two proofs for large primes.} Appendix~B uses a dimension estimate for three rectangles that continues below \(1301\) with different parameters. Lean constructs equations in six bidegrees and removes common factors in stages. It proves the same classification independently of the line-bundle arguments and numerical bounds in B.2--B.6.
 
 \Hd{How the formal prime estimate closes.}
 Write \(D=(p+3)/2\). Were concentration to fail, the signed marks would lie simultaneously on six nonzero equations of bidegrees bounded by
 \[
  (20,14),\ (18,17),\ (24,11),\ (30,9),\ (36,8),\ (w,7),
 \]
-where \(w=46\) through \(1341\) and \(48\) thereafter. At stage \(t=35,44,55\) use equations whose two original bounds sum to at most \(t\). After removing common bidegree \((j,j)\), an irreducible component of type \((e,e)\) carrying more than \((t-2j)e\) remaining marks divides every active equation by the intersection bound. Remove the component and its marks, replacing \(j\) by \(j+e\). At the last stage \(j\le7\). The formal estimates for the removed and residual counts are respectively
+where \(w=46\) through \(1341\) and \(48\) thereafter. The three residual bounds are proved for \(t=35,44,55\), in that order. The recursion begins at \(55\) and descends as needed to \(44\) and \(35\), retaining equations whose original degrees sum to at most the current \(t\). After removing common bidegree \((j,j)\), an irreducible component of type \((e,e)\) carrying more than \((t-2j)e\) remaining marks divides every active equation by the intersection bound. Remove the component and its marks, replacing \(j\) by \(j+e\). At the outer stage \(t=55\) we have \(j\le7\), whereas the two inner stages allow \(8,11\), respectively. At \(55\) the estimates for the removed and residual counts are respectively
 \[
  c_j+\lfloor(p-1301)j/14\rfloor,\qquad b_j,
 \]
@@ -363,9 +506,9 @@ Their sum is strictly less than \(D\), already impossible for the augmented cliq
 
 \newpage
 \subsection*{Proof index}
-Each link opens a fixed range of source lines. The original contributions are linked in the Goldbach archive. The conditional assembly, branch transfer and last maximization are in the companion repository. The combined statement and the rigid branch bound use the finite input explicitly. The second-genus transfer requires an endpoint classification as a hypothesis. The other entries are independent of this input.
+Each link specifies a commit and a range of lines. The Goldbach links point to the archived proofs. The companion repository adds the conditional assembly, branch transfer and refinements in Sections~\ref{ranges}--\ref{integral}. The last two rows treat \(3^{151}\).
 \begin{center}\small
-\renewcommand{\arraystretch}{1.28}
+\renewcommand{\arraystretch}{1.15}
 \setlength{\tabcolsep}{4.5pt}
 \begin{tabular}{@{}lll@{}}
 \toprule
@@ -384,19 +527,28 @@ B & \href{https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/217e566
  & \href{https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/217e56672abbd2b6eebba5bf2630caaf9e0e84f1/lean/Conjectures/ArxivProblems/PaleyPrimeOrbits.lean\#L899-L992}{Intersection bounds} & \href{https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/217e56672abbd2b6eebba5bf2630caaf9e0e84f1/lean/Conjectures/ArxivProblems/PaleyPrimeOrbits.lean\#L1129-L1267}{Bounds on residual marks}\\
  & \href{https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/217e56672abbd2b6eebba5bf2630caaf9e0e84f1/lean/Conjectures/ArxivProblems/PaleyPrimeOrbits.lean\#L1351-L1525}{Three rounds of elimination} & \href{https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/217e56672abbd2b6eebba5bf2630caaf9e0e84f1/lean/Conjectures/ArxivProblems/PaleyPrimeOrbits.lean\#L1526-L1613}{Prime classification from 1301}\\
 \addlinespace[3pt]
-3 & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/1c4ca902ed6deed33c44a3931137da327fe83e78/Branch.lean\#L48-L66}{Assembly with finite input} & \\
+3 & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/1c4ca902ed6deed33c44a3931137da327fe83e78/Branch.lean\#L48-L66}{Assembly with finite input} & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/6d3766cc4465094b33bc95e4b4a304a44c83070d/Effective.lean\#L91-L106}{Sizes in the Taylor extension}\\
+3 & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/d0da7e7d8e9228eb0deeb2d23063365d3b697e00/Taylor.lean\#L48-L172}{Affine maps and inversion} & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/d0da7e7d8e9228eb0deeb2d23063365d3b697e00/Taylor.lean\#L175-L301}{Taylor cliques and orbit fusion}\\
 \addlinespace[3pt]
 4 & \href{https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/a8ef01f670590342ce6d22311dc981e18fe7e62d/lean/Conjectures/ArxivProblems/HyperellipticHeight.lean\#L69-L172}{Extremal sums and branch sets} & \href{https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/a8ef01f670590342ce6d22311dc981e18fe7e62d/lean/Conjectures/ArxivProblems/HyperellipticHeight.lean\#L227-L273}{One projective type}\\
  & \href{https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/a8ef01f670590342ce6d22311dc981e18fe7e62d/lean/Conjectures/ArxivProblems/HyperellipticHeight.lean\#L364-L429}{Character sums at both genera} & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/1c4ca902ed6deed33c44a3931137da327fe83e78/Branch.lean\#L22-L37}{Transfer at the second genus}\\
  & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/1c4ca902ed6deed33c44a3931137da327fe83e78/Branch.lean\#L81-L160}{Rigid branch bound} & \\
 \addlinespace[3pt]
-5 & \href{https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/632867135e52355eb22ad8ad1dbfad1d00308190/lean/Conjectures/ArxivProblems/PaleyThirdSpectrum/Reduction.lean\#L27-L111}{Reduction to two pairs} & \href{https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/632867135e52355eb22ad8ad1dbfad1d00308190/lean/Conjectures/ArxivProblems/PaleyThirdSpectrum/Agreement.lean\#L220-L289}{Realizing every parameter}\\
+5 & \href{https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/632867135e52355eb22ad8ad1dbfad1d00308190/lean/Conjectures/ArxivProblems/PaleyThirdSpectrum/Reduction.lean\#L27-L111}{Reduction to two pairs} & \href{https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/632867135e52355eb22ad8ad1dbfad1d00308190/lean/Conjectures/ArxivProblems/PaleyThirdSpectrum/Agreement.lean\#L177-L203}{Realizing every parameter}\\
  & \href{https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/632867135e52355eb22ad8ad1dbfad1d00308190/lean/Conjectures/ArxivProblems/PaleyThirdSpectrum/Transfer.lean\#L267-L322}{Two degree-two fibers} & \href{https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/632867135e52355eb22ad8ad1dbfad1d00308190/lean/Conjectures/ArxivProblems/PaleyThirdSpectrum.lean\#L59-L138}{Complete upper spectrum}\\
  & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/1c4ca902ed6deed33c44a3931137da327fe83e78/ThirdPeak.lean\#L4-L71}{Third distinct size} & \\
+3, 5 & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/d0da7e7d8e9228eb0deeb2d23063365d3b697e00/Incidence.lean\#L14-L39}{Orbit counts given stabilizers} & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/d0da7e7d8e9228eb0deeb2d23063365d3b697e00/Incidence.lean\#L43-L67}{Counting with prescribed fibers}\\
+5 & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/d0da7e7d8e9228eb0deeb2d23063365d3b697e00/Orders.lean\#L59-L181}{Legendre changes of variables} & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/d0da7e7d8e9228eb0deeb2d23063365d3b697e00/Orders.lean\#L183-L230}{Spectrum given halving}\\
+ & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/d0da7e7d8e9228eb0deeb2d23063365d3b697e00/Arithmetic.lean\#L12-L54}{Two candidates given the order list} & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/d0da7e7d8e9228eb0deeb2d23063365d3b697e00/Orders.lean\#L233-L249}{Eventual consecutive sizes}\\
 \addlinespace[3pt]
-6 & \href{https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/8c6d459d4bc3f9e8b1fbd4817955ee17f8c0f943/lean/Conjectures/ArxivProblems/ConsecutiveIntegralSizes.lean\#L7-L103}{Consecutive integral sizes} & \\
+6 & \href{https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/8c6d459d4bc3f9e8b1fbd4817955ee17f8c0f943/lean/Conjectures/ArxivProblems/ConsecutiveIntegralSizes.lean\#L7-L103}{Consecutive integral sizes} & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/6d3766cc4465094b33bc95e4b4a304a44c83070d/Effective.lean\#L14-L89}{Construction from two traces}\\
+ & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/6d3766cc4465094b33bc95e4b4a304a44c83070d/Effective.lean\#L112-L173}{The norm and squared distance} & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/6d3766cc4465094b33bc95e4b4a304a44c83070d/Effective.lean\#L175-L206}{Maximal integral point sets}\\
+6 & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/d0da7e7d8e9228eb0deeb2d23063365d3b697e00/Orders.lean\#L22-L46}{The missing fifth} & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/d0da7e7d8e9228eb0deeb2d23063365d3b697e00/Arithmetic.lean\#L58-L68}{Two ordinary orders}\\
+ & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/d0da7e7d8e9228eb0deeb2d23063365d3b697e00/Arithmetic.lean\#L71-L97}{Parity obstruction} & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/d0da7e7d8e9228eb0deeb2d23063365d3b697e00/Arithmetic.lean\#L99-L106}{Interpolation widths}\\
+ & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/3e888f4c419bdb46c80d3b1466d45b0c4fa0365a/FiniteParity.lean\#L17-L110}{Finite interpolation and chart} & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/3e888f4c419bdb46c80d3b1466d45b0c4fa0365a/FiniteParity.lean\#L112-L194}{Reduction and realization}\\
+ & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/3e888f4c419bdb46c80d3b1466d45b0c4fa0365a/FiniteParity.lean\#L196-L238}{An even size with no successor} & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/3e888f4c419bdb46c80d3b1466d45b0c4fa0365a/FiniteParity.lean\#L241-L305}{Exactly two larger sizes}\\
 \bottomrule\end{tabular}\end{center}
-\medskip\noindent\textbf{Finite calculations.} The numbers below refer to the appendices. Use the \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/1c4ca902ed6deed33c44a3931137da327fe83e78/computation/replay.py\#L1-L78}{replay script} with the indicated files.
+\medskip\noindent\textbf{Finite calculations.} The numbers below refer to the appendices. Use the \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/d0da7e7d8e9228eb0deeb2d23063365d3b697e00/computation/replay.py\#L1-L86}{replay script} with the indicated files.
 
 \begin{center}\small
 \begin{tabular}{@{}lll@{}}
@@ -405,7 +557,7 @@ Part & Parameters & Reproduction files\\\midrule
 B.7 & 877--1297 & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/1c4ca902ed6deed33c44a3931137da327fe83e78/computation/Systems.py\#L1-L206}{rectangles}, \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/1c4ca902ed6deed33c44a3931137da327fe83e78/computation/CrossArithmetic.py\#L1-L189}{independent arithmetic}\\
 C & 29--241 & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/1c4ca902ed6deed33c44a3931137da327fe83e78/computation/Boundary.cpp\#L1-L220}{anchors}, \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/1c4ca902ed6deed33c44a3931137da327fe83e78/computation/Extend.py\#L1-L49}{extension}, \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/1c4ca902ed6deed33c44a3931137da327fe83e78/computation/Klein.py\#L1-L170}{symmetry}, \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/1c4ca902ed6deed33c44a3931137da327fe83e78/computation/Bands.py\#L1-L100}{search}\\
 D & 251--863 & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/1c4ca902ed6deed33c44a3931137da327fe83e78/computation/GramBody.inc\#L1-L414}{Gram tests}, \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/1c4ca902ed6deed33c44a3931137da327fe83e78/computation/KleinGram.py\#L1-L18}{driver}, \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/1c4ca902ed6deed33c44a3931137da327fe83e78/computation/GramRuns.txt\#L1-L98}{transcript}\\
-E & \(q<25\) & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/1c4ca902ed6deed33c44a3931137da327fe83e78/computation/SmallOrbits.py\#L1-L84}{orbit enumeration}, \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/1c4ca902ed6deed33c44a3931137da327fe83e78/computation/SmallOrbits.txt\#L1-L31}{representatives}\\
+E & \(q<25\) & \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/1c4ca902ed6deed33c44a3931137da327fe83e78/computation/SmallOrbits.py\#L1-L84}{orbit enumeration}, \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/1c4ca902ed6deed33c44a3931137da327fe83e78/computation/SmallOrbits.txt\#L1-L31}{representatives}, \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/d0da7e7d8e9228eb0deeb2d23063365d3b697e00/computation/SmallChecks.py\#L1-L83}{branch tests}\\
 \bottomrule
 \end{tabular}\end{center}
 \appendix
@@ -535,12 +687,12 @@ The estimate includes the quartic case at \(p=11\).
 
 The two stages at \(5,25\) have ranks \(b_1,r\). Under the assumed bound of 20, the reduction at 64 marks gives \(b_1\ge9\), \(r\in\{3,4,5\}\), with \(r=5\) forcing \(b_1=9\). The first-stage estimate excludes \(b_1=9\). The remaining ranks are excluded by bounds in \texttt{boundary125} for the pairs \((z,z^{125})\).
 
-\par\smallskip\noindent\(\bullet\)\enspace In rank three a nonzero determinant of bidegree at most \((9,3)\) vanishes on all marks. An irreducible factor of bidegree \((u,v)\) with \(u,v>0\) contains at most \(u+19v\) marks, improved to \(u+13v\) if simple. A factor in one variable contains at most its degree in marks, since both coordinates are injective. A repeated factor of positive second degree can be removed once, giving at most \(9+2\cdot19\) marks. Otherwise there are at most \(9+3\cdot13\). Both counts are below 64.
-\par\smallskip\noindent\(\bullet\)\enspace In rank four the maximal minors give \(i\in\{1,2\}\) and a nonzero common factor \(G\) of \(X\)-degree \(w\le23\) and \(Z\)-degree at most \(3-i\). This particular \(G\) has at most \(w+19(3-i)\) marks on it and at most \(i(23-w)\) off it. The inside count uses the exceptional \((2,2)\) estimate (\texttt{exclude\_exception}) as well as the mixed-degree fiber bound \((52-3v)u\le64+115v\). For \(v=1,2\) this gives \(u\le3,6\) respectively. For unequal degrees the component and its conjugate transpose meet in at most \(u^2+v^2\) points. For the outside count the bound is strict at \((i,w)=(2,1)\), where \texttt{strict\_outside} saves one of the possible 44 marks. The sum is \(61\) for \(i=1\) and \(65-w\) for \(i=2\). Only \(i=2,w=0\) remains, when the polynomial depends only on the second coordinate and contains at most one mark.
+\par\smallskip\noindent\(\bullet\)\enspace In rank three a nonzero determinant of bidegree at most \((9,3)\) vanishes on all marks. An irreducible factor of bidegree \((u,v)\) with \(u,v>0\) contains at most \(u+19v\) marks, improved to \(u+13v\) if simple. For a simple factor with nonzero \(X\)-derivative the fiber inequality \((52-3v)u\le40v\) gives \(u<v\), as \(v\le3\). The zero derivative case uses the separate \(u+13v\) bound. A factor in one variable contains at most its degree in marks, since both coordinates are injective. A repeated factor of positive second degree can be removed once, giving at most \(9+2\cdot19\) marks. Otherwise there are at most \(9+3\cdot13\). Both counts are below 64.
+\par\smallskip\noindent\(\bullet\)\enspace In rank four the maximal minors give \(i\in\{1,2\}\) and a nonzero common factor \(G\) of \(X\)-degree \(w\le23\) and \(Z\)-degree at most \(3-i\). This particular \(G\) has at most \(w+19(3-i)\) marks on it and at most \(i(23-w)\) off it. The inside count uses the exceptional \((2,2)\) estimate (\texttt{exclude\_exception}) and, when \(\partial_X F\ne0\) for the factor \(F\), the mixed-degree fiber bound \((52-3v)u\le64+115v\). For \(v=1,2\) this gives \(u\le3,6\) respectively. When \(\partial_X F=0\), use \(u+13v\) directly. For unequal degrees in the nonzero derivative case the component and its conjugate transpose meet in at most \(u^2+v^2\) points. For the outside count the bound is strict at \((i,w)=(2,1)\), where \texttt{strict\_outside} saves one of the possible 44 marks. The sum is \(61\) for \(i=1\) and \(65-w\) for \(i=2\). Only \(i=2,w=0\) remains, when the polynomial depends only on the second coordinate and contains at most one mark.
 
 \textbf{Other higher powers.} Use the higher-power estimate (\texttt{higher}) for \(p\ge3\) prime, \(n\ge3\), \(q=p^n\ge81\), \(q\ne125\). It rules out \(N=(q+(q\bmod4)+2)/2\) distinct marks in \(K\) satisfying (1) if all agreement sets satisfy (5) and (7) with \(40\) allowed at \(343\). These are exactly the applicable hypotheses, including \(z^{q^2}=z\).
 
-In this calculation the last row rank is \(t\) or \(t+1\). For the sum \(H'\) of the reduced row degrees in \(X\), the degree bounds and choice of coefficient give an integer \(c\ge1\) with \(ct<N\). At rank \(t+1\) one has \(tH'<N\), contradicting the bound \(N\le\max(tH',ct)\) from the maximal minors. At rank \(t\) the determinant gives \(N\le H'+ct\), while \(H'+ct<N\) except for a possible tie at \(343\). At \(81\) the upper bound is \(1+19\cdot2<42\). At \(343\) it is \(14+40\cdot4=174=N\). Here the strict component bound is \(<u+40v\) for \(0<u\le3v,\ 1\le v\le4\), the range in \texttt{kernel343}. For unequal degrees use \(u^2+v^2\le40v\). The bilinear case uses the agreement bound of 40. Higher equal degrees use the strict curve estimate (\texttt{strict\_curve}), and the determinant argument gives \(N<H'+ct\) in the tie case.
+In this calculation the last row rank is \(t\) or \(t+1\). For the sum \(H'\) of the reduced row degrees in \(X\), the degree bounds and choice of coefficient give an integer \(c\ge1\) with \(ct<N\). At rank \(t+1\) one has \(tH'<N\), contradicting the bound \(N\le\max(tH',ct)\) from the maximal minors. At rank \(t\) the determinant gives \(N\le H'+ct\), while \(H'+ct<N\) except for a possible tie at \(343\). At \(81\) the upper bound is \(1+19\cdot2<42\). At \(343\) it is \(14+40\cdot4=174=N\). A factor \(F\) with \(\partial_X F=0\) and positive bidegrees contributes at most \(u+25v<u+40v\). For the nonzero derivative case the strict component bound is \(<u+40v\) for \(0<u\le3v,\ 1\le v\le4\), the range in \texttt{kernel343}. For unequal degrees use \(u^2+v^2\le40v\). The bilinear case uses the agreement bound of 40. Higher equal degrees use the strict curve estimate (\texttt{strict\_curve}), and the determinant argument gives \(N<H'+ct\) in the tie case.
 
 \subsection{The three finite cases}
 
@@ -571,8 +723,7 @@ Let \(p\ge877\) be prime, \(F=\mathbb F_p\), \(E=\mathbb F_{p^2}\), \(K=\overlin
  \qquad m_* = d+\varepsilon = (p+(p\bmod4))/2,\qquad n=m_*+1 .\end{gathered}
 \]
 
-\textbf{Theorem.} For every clique \(S_0\) of size \(m_*\), some subline contains at least \(d\) points of \(S_0\cup\{\infty\}\). The second largest size of an inclusion-maximal clique is \(m_*\). At that size there are exactly two orbits under the full automorphism group. The representatives are given in Section~\ref{models}.
-
+\textbf{Theorem.} For every clique \(S_0\) of size \(m_*\), some subline contains at least \(d\) points of \(S_0\cup\{\infty\}\). The second largest size of an inclusion-maximal clique is \(m_*\). At that size the inclusion-maximal cliques form exactly two orbits under the full automorphism group. The representatives are given in Section~\ref{models}.
 
 Choose \(a\in E\setminus S_0\). Map \(S_0\cup\{\infty\}\) by \(x\mapsto1/(x-a)\) to a finite set \(S\) of \(n=D+\varepsilon\) elements. Assign \(\sigma_{1/(x-a)}=\chi_E(x-a)\) and \(\sigma_0=1\). Since \(-1\) is square in \(E\) and \(d(p-1)=(p^2-1)/2\), differences satisfy
 \[
@@ -815,7 +966,7 @@ For \(a,b\ge1,\ r\ge0\) set \(G=(a-1)(b-1)\) and
  \{a(U-1)+b(V-1)-UV+r+1:\\ &\qquad
  1\le U\le b,\ 1\le V\le a,\ UV\ge r+1\}\big),\end{aligned}               \tag{13}
 \]
-using integer \(U,V\). For the corresponding gonality function on the quadric see \href{https://arxiv.org/pdf/1709.07254\#page=15}{Cools, D'Adderio, Jensen and Panizzut, Section 5, Theorem 26}\first{18}. We give the argument over the coefficient fields needed here. The function is nondecreasing in \(r\), since increasing \(r\) raises the entries and can only remove choices. A rectangular entry equals \(G+r-(b-U)(a-V)\), so \(\delta=G+r\) for \(r\ge G\). Also
+using integer \(U,V\). For the corresponding gonality function on the quadric see \href{https://arxiv.org/pdf/1709.07254\#page=15}{Cools, D'Adderio, Jensen and Panizzut, Section 5, Theorem 26}\first{24}. We give the argument over the coefficient fields needed here. The function is nondecreasing in \(r\), since increasing \(r\) raises the entries and can only remove choices. A rectangular entry equals \(G+r-(b-U)(a-V)\), so \(\delta=G+r\) for \(r\ge G\). Also
 \[
  \delta_{a,b}(r)\ge 2\sqrt{ab(r+1)}-a-b .                      \tag{14}
 \]
@@ -991,7 +1142,7 @@ Group & 0 & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9\\
    \[
     \min\{2xy-\delta_{x,y}(k-2),\,I(x,y)\}.
    \]
-   The entries follow from (16) and step 1 applied to the generic integral member in its proof. All residual systems still have their dimension bounds after extending scalars. Minimize the resulting upper bounds over triples and \(n_{\max}\).
+   The entries follow from (16) and step 1 applied to the generic integral member in its proof. Take the conjugate transpose over the original field before adjoining the generic coefficients. All residual systems still have their dimension bounds after extending scalars. Minimize the resulting upper bounds over triples and \(n_{\max}\).
 
 \textbf{Successive cutoffs.} Let \(W_i\) denote the previous surviving upper bounds on outside marks. The new common divisor divides the previous one, so only \(j\le i\) can descend from \(i\). The quotient of type \((i-j,i-j)\) costs at most \((i-j)(m-2j)\) outside marks. Equal-degree factors satisfy Section~B.5, and for an unequal factor \(u^2+v^2\le(i-j)(u+v)\le(m-2j)(u+v)/2\), since \(2i\le m\). Hence after the first cutoff take the minimum also with
 \[
@@ -1021,7 +1172,7 @@ Group & Cutoff & Triples & Degrees & Upper bounds\\
 \bottomrule\end{tabular}
 \end{center}
 
-In particular the first group's bound at degree five falls to \(163<164\) at cutoff 55. Every group ends empty. Together with Section~B.6 this proves concentration.
+In particular the first group's bound at degree five falls to \(163<164\) at cutoff 55. Every group ends empty. Together with Section~B.6 this proves concentration. Proposition~\ref{criterion} now gives the assertion about maximal cliques as in Section~\ref{ranges}.
 
 \section{Four marks and the search for primes from 29 through 241}\label{cpu}
 Let \(p\) be a prime in this interval, \(L=\mathbb F_p\) and \(E=\mathbb F_{p^2}\). In the Paley graph \(P(p^2)\), two distinct elements of \(E\) are adjacent when their difference is a square. Write \(\chi\) for the quadratic character of \(E\). Put
@@ -1032,7 +1183,6 @@ Let \(p\) be a prime in this interval, \(L=\mathbb F_p\) and \(E=\mathbb F_{p^2}
 A mark is a point of \(\mathbf P^1(E)\). A subline is a fractional linear image of \(L\cup\{\infty\}\).
 
 \textbf{Theorem.} For every clique \(S\) of size \(m\), some subline contains at least \(d\) of the \(N=m+1=d+e\) marks of \(T=S\cup\{\infty\}\). The inclusion-maximal cliques of this size form exactly two orbits under the full graph automorphism group.
-
 
 \subsection{Choosing four marks}
 
@@ -1129,7 +1279,7 @@ Indeed the identity fixes \(|X\setminus L|\) values. The three transpositions ha
 
 \textbf{Reproduction.} The script \texttt{replay.py cpu} specifies all compiler flags and compares output digests with \texttt{cpu.json}. Compile Boundary.cpp directly for the first row. For subsequent rows compile the C++20 emitted by Extend.py, Klein.py and Bands.py, respectively. The successive generators check their source inputs. The first executable takes no parameters. The next takes \(89,169\), the third takes \(173,193\) and \(197,211\) in separate runs, and the last takes each listed prime, with the extra endpoints \(0,1\) and \(1,1000000\) for \(223\).
 
-For these primes all field products are bounded by \(241^3<2^{31}\). Residue arrays have length 64 in the first row and 256 thereafter, sufficient for \(d\le42\) and \(d\le121\), respectively. Graph widths are checked before use, and the counters are unsigned 64-bit integers. The records are exhaustive integer computations, independent of a proof assistant. Only successful runs with the guards intact contribute. Across \(19{,}638\) orbits all \(134\) terminals passed, each with a qualifying subline through at least three anchors. The terminal count refers to leaves of the reduced search. By Sections~C.1--C.3 a counterexample would reach a failing leaf. This proves the subline assertion.
+For these primes all field products are bounded by \(241^3<2^{31}\). Residue arrays have length 64 in the first row and 256 thereafter, sufficient for \(d\le42\) and \(d\le121\), respectively. Graph widths are checked before use, and the counters are unsigned 64-bit integers. The records are exhaustive integer computations, independent of a proof assistant. Only successful runs with the guards intact contribute. Across \(19{,}638\) orbits all \(134\) terminals passed, each with a qualifying subline through at least three anchors. The terminal count refers to leaves of the reduced search. By Sections~C.1--C.3 a counterexample would reach a failing leaf. This proves the subline assertion. Apply Proposition~\ref{criterion} as in Section~\ref{ranges} to obtain the orbit assertion.
 
 \section{Integer Gram inequalities for primes from 251 through 863}\label{gpu}
 Let \(p\) be a prime in this interval, \(F=\mathbb F_p\), \(E=\mathbb F_{p^2}\),
@@ -1239,7 +1389,7 @@ nonsquareness and \(g^{(p^2-1)/s}\ne1\) for each prime divisor \(s\) of
 \(p^2-1\). If \(B_0=0\) and \(g\) is a unit, its order divides \(2(p-1)\).
 
 Put \(N=(p^2-1)/2\). Encode \(g^{2i}\) by \(i\bmod N\), with separate
-sentinels for zero and infinity. The real codes are multiples of \(d\).
+sentinels for zero and infinity. Among nonzero square codes, the real ones are exactly the multiples of \(d\).
 Let \(\ell(i)\) encode \(g^{2i}-1\) when this is a nonzero square.
 The orbit operations on eligible codes are
 \(-i,N/2+\ell(i),pi\bmod N\). The representative is the least code,
@@ -1290,7 +1440,7 @@ a subset if necessary. Thus \(4n<k\) excludes the rank outright.
 Index vertices as \((i,g)\) for \(1\le i\le n,\ g\in G=\mathbb F_2^2\),
 where \(g\) takes the least-code point of orbit \(i\) to the vertex.
 Label the identity and three displayed maps by \(0,1,2,3\) in that order.
-Choose integers \(a,S_0>0\), a penalty \(b\ge0\), and four integer
+Choose integers \(a,S_0>0\), an integer penalty \(b\ge0\), and four integer
 matrices \(X_s\) of common width \(l\ge n\), padded to \(l\times l\).
 For \(\chi_s(g)=(-1)^{s\cdot g}\) put
 \[
@@ -1381,10 +1531,9 @@ Prime range & Primes & Ranks\\
 \bottomrule\end{tabular}
 \end{center}
 
-
 The archived configuration uses 64-bit Windows with BMI2 and AVX-512 for the CPU programs. The full Gram replay uses CUDA 13, cuBLAS and NVRTC, with an SM 12.0 GPU as device zero. The required free memory after initialization is \(21\ell^2+512\cdot 2^{20}\) bytes for padded width \(\ell\). The recorded build used G++ 16.2.0 with the Windows packages \texttt{nvidia-cuda-nvrtc} 13.5.79, \texttt{nvidia-cuda-runtime} 13.5.76 and \texttt{nvidia-cublas} 13.11.0.59 installed under \texttt{computation/cube}. The driver loads the libraries from \texttt{cube/nvidia/cu13/bin/x86\_64} relative to the computation directory.
 
-The archived runs recorded \(467{,}163\) ranks requiring product tests and \(536{,}896\) product rounds, with four integer matrix products per round. Each rank either ended in a preliminary exclusion or passed the inequality above. The rank intervals in \texttt{GramRuns.txt} partition the required ranges. Checking their lengths and counters establishes coverage only. To verify the arithmetic, regenerate the search and run the products, as specified in Section~\ref{audit}. The conditional finite theorem now supplies concentration in this interval.
+The archived runs recorded \(467{,}163\) ranks requiring product tests and \(536{,}896\) product rounds, with four integer matrix products per round. Each rank either ended in a preliminary exclusion or passed the inequality above. The rank intervals in \texttt{GramRuns.txt} partition the required ranges. All 97 runs succeeded on the first trial. A replay must match the full output row and exit successfully after cleanup. The original launcher checked the exit status before recording the row. The rows contain neither the individual matrices nor the exit codes. Checking their lengths and counters establishes coverage only. To verify the arithmetic, regenerate the search and run the products, as specified in Section~\ref{audit}. The conditional finite theorem now supplies concentration in this interval.
 \section{Orbit representatives below 25}\label{small}
 Let \(q=p^h<25\) be an odd prime power, \(L=\mathbb F_q\), \(E=\mathbb F_{q^2}\), \(Q=q^2\), and \(N=Q-1\). In \(P(Q)\) two distinct vertices of \(E\) are adjacent if their difference is a square. Write \(\chi\) for the quadratic character of \(E\), with \(\chi(0)=0\). The size in \href{https://arxiv.org/pdf/2102.03822v3\#page=3}{Goryainov, Masley and Shalaginov, Problem 4} is
 \[
@@ -1395,7 +1544,7 @@ In particular \(m=5\) at both \(q=7\) and \(q=9\). We classify inclusion-maximal
 
 \subsection{The representatives}
 
-Use the 30 rows of \texttt{SmallOrbits.txt} in the accompanying repository, numbered \textbf{from one within each \(q\)-block}. A row with field code \(\xi\) and final list \(I\) represents
+Use the 30 rows of \href{https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits/blob/1c4ca902ed6deed33c44a3931137da327fe83e78/computation/SmallOrbits.txt\#L1-L31}{\texttt{SmallOrbits.txt}} in the accompanying repository, numbered \textbf{from one within each \(q\)-block}. A row with field code \(\xi\) and final list \(I\) represents
 \[
  \begin{gathered}S_I=\{0\}\cup\{g^{2i}:i\in I\},\qquad
  g=X\bmod\left(X^{2h}-\sum_{j=0}^{2h-1}\xi_j X^j\right),
@@ -1432,26 +1581,11 @@ Put \(\bar u=u^q,\ \alpha=g^d\), so \(\bar\alpha=-\alpha\). With \(B_u=\{t\in L:
  D=B_\alpha\cup\{\alpha\}\cup\{-\alpha:\epsilon=1\},\qquad
  A=\alpha\{v\in E:v^d=1\}\cup\{0:\epsilon=1\}.
 \]
-The map \(t\mapsto(t-\bar u)/(t-u)\) takes \(L\cup\{\infty\}\) bijectively onto the group of order \(q+1\) of norm-one elements. Indeed it is injective, has norm one on this set, and sends infinity to one. On \(L\) its \(d\)-th power equals \(\chi(t-u)\). Thus \(|B_u|=d-1\).
-
-If \(v\notin L\) is adjacent to every member of \(B_u\), then \(B_v=B_u\). For \(a=u,v\) the polynomial
-\[
-             \big((X-a)(X-\bar a)\big)^{(q-1)/2}
-\]
-has value \(\chi(t-a)\) at every \(t\in L\). The two polynomials agree at \(q\) points and have degree \(q-1\), so their roots agree. Thus \(v=u\) or \(\bar u\). The conjugate has the same neighbors on \(L\), and \(\chi(u-\bar u)=(-1)^d\). Since \(L^\times\) consists of squares, this proves that \(D\) is a maximal \(m\)-clique, also in characteristic three.
-
-The projectivity
-\[
-             z\longmapsto\alpha\,\frac{z+\alpha}{z-\alpha}
-                    =\alpha+\frac{2\alpha^2}{z-\alpha}
-\]
-takes \(D\cup\{\infty\}\) onto \(A\cup\{\infty\}\). Inversion at a marked pole preserves the clique condition on the new finite points and on all one-point enlargements. Differences become reciprocals of clique differences or, up to sign, quotients of a difference by two others. The inverse has the same property and \(2\alpha^2\in L^\times\). Hence \(A\) is maximal as well.
-
-Write \(R(S)\) for the maximum number of points of \(S\cup\{\infty\}\) on a projective image of \(L\cup\{\infty\}\). A triple determines a unique such subline by normalizing its points to \(\infty,0,1\). For \(q\ge9\) the two models have \(R=d\) with a unique maximizing subline, since each has \(d\) points on the indicated subline and \(2d-2>m+1\). It contains infinity for \(D\) and misses infinity for \(A\). For \(q=3\) the models coincide with \(\alpha L\). At \(q=5,7\) the orbit calculation below identifies them.
+The neighbor calculation and projectivity in Section~\ref{models} identify these two models for \(q\ge5\), and Proposition~\ref{criterion} gives their unique rich sublines for \(q\ge9\). At \(q=3\) the two sets coincide with \(\alpha L\). At \(5,7\) the orbit calculation below identifies them.
 
 \subsection{Why the group is complete}
 
-We include an elementary proof of the \href{https://arxiv.org/pdf/2102.03822v3\#page=5}{Paley automorphism theorem of Carlitz} in this setting. The maps in the classification preserve adjacency. Conversely translate a graph automorphism to a permutation \(f\) fixing zero. Put \(s=2h,\ a=(p-1)/2,\ H=N/2=a(1+p+\cdots+p^{s-1})\). Preservation of both edges and nonedges gives, as functions on \(E^2\),
+We include an elementary proof of the \href{https://arxiv.org/pdf/2102.03822v3\#page=5}{Paley automorphism theorem following from Carlitz's permutation theorem} in this setting. The maps in the classification preserve adjacency. Conversely translate a graph automorphism to a permutation \(f\) fixing zero. Put \(s=2h,\ a=(p-1)/2,\ H=N/2=a(1+p+\cdots+p^{s-1})\). Preservation of both edges and nonedges gives, as functions on \(E^2\),
 \[
                         (f(x)-f(y))^H=(x-y)^H .
 \]
@@ -1482,7 +1616,6 @@ cliques by counting incidences with the \(QN/2\) ordered edges. These are the fo
 
 For the \(R\) column, send each augmented mark in turn to infinity by inversion at it, using the identity for infinity itself. For each finite image \(x\), group the other finite images \(y\) by \(\log_g(y-x)\bmod(q+1)\). Two differences agree in direction exactly when their quotient is in \(L^\times=\langle g^{q+1}\rangle\). Sublines through infinity are precisely affine \(L\)-lines with infinity adjoined. The largest bin over all choices plus two, for \(x\) and the pole, is therefore \(R\). For \(q\ge9\) the fifteen additional rows are exactly those with \(R<d\).
 
-
 \section*{Acknowledgments}
 I thank the \href{https://www.goldbach.tech/}{Our Goldbach Community} contributors for maintaining the problem desks, verification infrastructure and public proof archive, and the Lean and Mathlib communities for the libraries used throughout. The questions and constructions of Goryainov, Masley and Shalaginov motivated this work.
 
@@ -1509,37 +1642,42 @@ between maximal cliques in Paley graphs of square order},
 \emph{Discrete Math.} \textbf{345} (2022), 112853.
 \href{https://arxiv.org/pdf/2102.03822v3\#page=2}{Problem~3, preprint p.~2}.}
 \bibentry{5}{Z. Li, \href{https://hexagonmath.org/2612.12340v1}{The clique gap in Paley graphs of square order}, Hexagon 2612.12340v1 (2026).}
-\bibentry{6}{S. Goryainov, \href{https://sgoryainov.github.io/SUSTech_Conference_2022_Goryainov_slides.pdf\#page=26}{On maximal cliques in Paley graphs of square order}, conference slides (2022), Conjecture~2.}
-\bibentry{7}{H. Chen, S. Goryainov and C. Hu,
+\bibentry{6}{A. E. Brouwer, \href{https://aeb.win.tue.nl/preprints/paleyclique.pdf\#page=2}{Maximal cliques in the Paley graph of square order}, note dated 22 September 2022, p.~2.}
+\bibentry{7}{S. Goryainov, \href{https://sgoryainov.github.io/SUSTech_Conference_2022_Goryainov_slides.pdf\#page=26}{On maximal cliques in Paley graphs of square order}, conference slides (2022), Conjecture~2.}
+\bibentry{8}{H. Chen, S. Goryainov and C. Hu,
 \href{https://arxiv.org/abs/2410.04024}{Second largest maximal cliques
 in small Paley graphs of square order}, arXiv:2410.04024 (2024).}
-\bibentry{8}{C. Hu and H. Chen,
+\bibentry{9}{C. Hu and H. Chen,
 \href{https://gxkz.cbpt.cnki.net/portal/journal/portal/client/paper/54a070851e2d661672a8ac562f59288f}{Second-largest
 maximal cliques in Paley graphs of square order} (in Chinese),
 \emph{J. Guangxi Univ. (Nat. Sci. Ed.)} \textbf{51} (2026), 476--487.
 \href{https://doi.org/10.13624/j.cnki.issn.1001-7445.2026.0476}{DOI}.}
-\bibentry{9}{A. E. Brouwer, S. Goryainov, L. Shalaginov and C. H. Yip,
+\bibentry{10}{A. E. Brouwer, S. Goryainov, L. Shalaginov and C. H. Yip,
 \href{https://doi.org/10.1007/s10623-026-01850-w}{Cliques in Paley
 graphs of square order and in Peisert graphs}, \emph{Des. Codes Cryptogr.}
 \textbf{94} (2026), article 101.
 \href{https://arxiv.org/pdf/2503.09914\#page=3}{Preprint, Section~1.6}.}
-\bibentry{10}{M. Kiermaier and S. Kurz,
+\bibentry{11}{M. Kiermaier and S. Kurz,
 \href{https://arxiv.org/abs/0804.1285}{Maximal integral point sets in
 affine planes over finite fields}, \emph{Discrete Math.} \textbf{309}
 (2009), 4564--4575.}
-\bibentry{11}{Z. Li, \href{https://hexagonmath.org/2612.12551v1}{Dyadic limits for maximal cliques in Paley graphs}, Hexagon 2612.12551v1 (2026).}
-\bibentry{12}{Z. Li, \href{https://hexagonmath.org/2612.12694v1}{Clique densities and eigenfunction supports in Paley graphs}, Hexagon 2612.12694v1 (2026).}
-\bibentry{13}{A. Cochrane, \href{https://arxiv.org/abs/2612.36673}{Breaking
+\bibentry{12}{Z. Li, \href{https://hexagonmath.org/2612.12551v1}{Dyadic limits for maximal cliques in Paley graphs}, Hexagon 2612.12551v1 (2026).}
+\bibentry{13}{Z. Li, \href{https://hexagonmath.org/2612.12694v1}{Clique densities and eigenfunction supports in Paley graphs}, Hexagon 2612.12694v1 (2026).}
+\bibentry{14}{A. Cochrane, \href{https://arxiv.org/abs/2612.36673}{Breaking
 the square-root barrier for Paley cliques and bilinear character sums},
 arXiv:2612.36673 (2026), Sections~3--4.}
-
-\bibentry{14}{A. Garcia and S. Tafazolian, \href{https://doi.org/10.4064/aa135-3-1}{Certain maximal curves and Cartier operators}, Acta Arith. \textbf{135} (2008), 199--218. See \href{https://www.impan.pl/shop/publication/transaction/download/product/81908}{Lemma 2.7, Corollary 3.6 and Theorems 6.1 and 6.3}.}
-\bibentry{15}{R. Ohashi, \href{https://arxiv.org/pdf/2606.10414v1\#page=4}{On superspecial hyperelliptic curves of Rosenhain forms}, arXiv:2606.10414v1 (2026), Proposition~2.4.}
-\bibentry{16}{H. Borges and L. Reis, \href{https://arxiv.org/pdf/2610.37777v1\#page=14}{Maximal curves with few automorphisms}, arXiv:2610.37777v1 (2026), Section~6.}
-\bibentry{17}{G. Martin and C. H. Yip,
+\bibentry{15}{S. Goryainov, \href{https://sgoryainov.github.io/AHU_22nd_joint_seminar_2023_slides.pdf\#page=44}{On maximal cliques in Paley graphs of square order}, 22nd AHU--USTC--AHJZU Joint International Seminar on Algebraic Combinatorics, 8 July 2023, slides 42--44.}
+\bibentry{16}{A. Garcia and S. Tafazolian, \href{https://doi.org/10.4064/aa135-3-1}{Certain maximal curves and Cartier operators}, Acta Arith. \textbf{135} (2008), 199--218. See \href{https://www.impan.pl/shop/publication/transaction/download/product/81908}{Lemma 2.7, Corollary 3.6 and Theorems 6.1 and 6.3}.}
+\bibentry{17}{R. Ohashi, \href{https://arxiv.org/pdf/2606.10414v1\#page=4}{On superspecial hyperelliptic curves of Rosenhain forms}, arXiv:2606.10414v1 (2026), Proposition~2.4.}
+\bibentry{18}{M. Kudo and S. Harashita, \href{https://doi.org/10.1007/978-3-030-05153-2_3}{Superspecial hyperelliptic curves of genus 4 over small finite fields}, \emph{Arithmetic of Finite Fields}, WAIFI 2018, pp.~58--73, Corollary~5. See also \href{https://arxiv.org/pdf/1907.00894\#page=10}{Algorithmic study of superspecial hyperelliptic curves over finite fields}, Corollary~3.3.2.}
+\bibentry{19}{H. Borges and L. Reis, \href{https://arxiv.org/pdf/2610.37777v1\#page=14}{Maximal curves with few automorphisms}, arXiv:2610.37777v1 (2026), Section~6.}
+\bibentry{20}{G. Martin and C. H. Yip,
 \href{https://doi.org/10.1090/proc/17035}{Distribution of power residues
 over shifted subfields and maximal cliques in generalized Paley graphs},
 \emph{Proc. Amer. Math. Soc.} \textbf{153} (2025), 109--124.}
-\bibentry{18}{F. Cools, M. D'Adderio, D. Jensen and M. Panizzut, \href{https://arxiv.org/abs/1709.07254}{Brill--Noether theory of curves on \(\mathbf P^1\times\mathbf P^1\): tropical and classical approach}, arXiv:1709.07254, Theorem~26.}
+\bibentry{21}{W. C. Waterhouse, \href{https://doi.org/10.24033/asens.1183}{Abelian varieties over finite fields}, \emph{Ann. Sci. \'Ecole Norm. Sup.} (4) \textbf{2} (1969), 521--560, \href{https://www.numdam.org/article/ASENS_1969_4_2_4_521_0.pdf\#page=17}{Theorem~4.1}.}
+\bibentry{22}{R. Auer and J. Top, \href{https://doi.org/10.1006/jnth.2001.2760}{Legendre elliptic curves over finite fields}, \emph{J. Number Theory} \textbf{95} (2002), 303--312, \href{https://arxiv.org/pdf/math/0106273\#page=2}{Theorem~1.1 and Lemma~2.1}.}
+\bibentry{23}{O. Ahmadi and R. Granger, \href{https://doi.org/10.1016/j.jnt.2011.12.013}{On isogeny classes of Edwards curves over finite fields}, \emph{J. Number Theory} \textbf{132} (2012), 1337--1358, \href{https://arxiv.org/pdf/1103.3381\#page=16}{preprint Theorem~6.7}.}
+\bibentry{24}{F. Cools, M. D'Adderio, D. Jensen and M. Panizzut, \href{https://doi.org/10.5802/alco.47}{Brill--Noether theory of curves on \(\mathbf P^1\times\mathbf P^1\): tropical and classical approaches}, \emph{Algebr. Comb.} \textbf{2} (2019), 323--341, Theorem~5.2.}
 \endgroup
 \end{document}
