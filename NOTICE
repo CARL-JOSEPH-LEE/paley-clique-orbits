@@ -7,8 +7,10 @@ are unmodified contributions by Zhongshu Li (@carl-joseph-lee) to Goldbach
 Proofs under Apache-2.0. The last file sits at the root here. The links below
 identify the source revisions, with one entry per file. Branch.lean and
 ThirdPeak.lean reuse and extend the corresponding proofs under that license.
-Taylor.lean, Orders.lean, Arithmetic.lean and Incidence.lean were written for
-this paper. They are distributed here under Apache-2.0.
+Taylor.lean, Orders.lean, Arithmetic.lean, Incidence.lean and FiniteParity.lean
+were written for this paper. FiniteParity.lean adapts the chart reduction
+and completion arguments from PaleyThirdSpectrum below. These modules
+are distributed under Apache-2.0.
 The external tools, Lean, Mathlib and their dependencies retain their licenses.
 
 https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/8c6d459d4bc3f9e8b1fbd4817955ee17f8c0f943/lean/Conjectures/ArxivProblems/ConsecutiveIntegralSizes.lean#L1-L103
