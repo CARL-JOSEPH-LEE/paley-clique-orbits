@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "引用本项成果时请注明论文题目、作者及所用版本的提交哈希。原始证明的首发位置详见 NOTICE。"
+message: "引用论文请注明作者、篇名和 Hexagon 预印本编号 2612.13525v1。引用形式化证明或计算程序时请一并注明提交哈希，首次公开的证明来源见 NOTICE。"
 type: software
 title: "Two Orbits at the Clique Gap in Paley Graphs of Square Order"
 authors:
@@ -7,6 +7,8 @@ authors:
     given-names: Zhongshu
     orcid: "https://orcid.org/0009-0000-8241-0182"
 repository-code: "https://github.com/CARL-JOSEPH-LEE/paley-clique-orbits"
+url: "https://hexagonmath.org/2612.13525v1"
+date-released: "2026-12-31"
 license: Apache-2.0
 keywords:
   - Paley graphs
@@ -16,3 +18,17 @@ keywords:
   - integral point sets
   - Legendre elliptic curves
   - Lean
+preferred-citation:
+  type: report
+  title: "Two Orbits at the Clique Gap in Paley Graphs of Square Order"
+  authors:
+    - family-names: Li
+      given-names: Zhongshu
+      orcid: "https://orcid.org/0009-0000-8241-0182"
+  year: 2026
+  date-published: "2026-12-31"
+  institution:
+    name: "Hexagon"
+  number: "2612.13525v1"
+  url: "https://hexagonmath.org/2612.13525v1"
+  notes: "Hexagon preprint, version 1. Lean 4 proofs and finite computations are available in the accompanying repository."

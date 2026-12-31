@@ -1,6 +1,8 @@
 # Paley 图中的第二大极大团，为什么过了 23 就只剩两种？
 
-[英文论文](manuscript/main.pdf) · [LaTeX 源码](manuscript/main.tex) · [原问题第 4 问](https://arxiv.org/pdf/2102.03822v3#page=3) · [早期证明与版本记录](NOTICE)
+**Hexagon 英文预印本**　[Two Orbits at the Clique Gap in Paley Graphs of Square Order](https://hexagonmath.org/2612.13525v1) · [阅读 PDF](https://hexagonmath.org/pdf/2612.13525v1)
+
+[仓库版 PDF](manuscript/main.pdf) · [LaTeX 源码](manuscript/main.tex) · [原问题第 4 问](https://arxiv.org/pdf/2102.03822v3#page=3) · [早期证明与版本记录](NOTICE)
 
 在阶为 $23^2$ 和 $25^2$ 的 Paley 图中，第二大的极大团都恰好有 **13 个点**。如果允许用图的自同构把一种摆法变成另一种，那么前者有四种摆法，后者只有两种。这两种会一直保留下去吗？
 
@@ -198,6 +200,8 @@ python -B replay.py gram
 
 安装 [Tectonic](https://tectonic-typesetting.github.io/)，回到仓库根目录，执行 `tectonic manuscript/main.tex`。正文编号与附录中的局部公式编号以所属章节为准。
 
-## 署名与许可
+## 引用、署名与许可
 
-作者为 Zhongshu Li。研究、形式化、计算、写作和审阅主要使用了人工智能工具。感谢 Our Goldbach Community、Lean 和 Mathlib 社区。仓库采用 [Apache 2.0 许可](LICENSE)，引用信息见 [CITATION.cff](CITATION.cff)。
+论文于 2026 年 12 月 31 日（UTC）在 Hexagon 公开。引用论文时请注明预印本编号 [2612.13525v1](https://hexagonmath.org/2612.13525v1)，可直接下载 [BibTeX 引文](https://hexagonmath.org/api/bibtex/2612.13525v1)。引用 Lean 证明或计算程序时，请同时注明所用的提交哈希。
+
+作者为 Zhongshu Li。研究、形式化、计算、写作和审阅主要使用了人工智能工具。感谢 Our Goldbach Community、Lean 和 Mathlib 社区。Hexagon 预印本采用 [CC BY 4.0 许可](https://creativecommons.org/licenses/by/4.0/)，仓库代码采用 [Apache 2.0 许可](LICENSE)。引用信息见 [CITATION.cff](CITATION.cff)。
